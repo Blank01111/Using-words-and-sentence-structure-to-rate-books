@@ -1,0 +1,166 @@
+---
+title: "Bayesian linear regression"
+output: pdf_document
+date: "2026-09-28"
+---
+
+```{r}
+# Removing all stored variables
+rm(list = ls())
+```
+
+```{r}
+# Read cleaned books dataset
+books.data <- read.csv("books_final_cleaned.csv")
+# Removing the genre column
+books.data <- books.data[, -8]
+# Viewing the first 6 entries
+head(books.data)
+```
+
+```{r}
+# Defining the explanatory variable matrix
+X <- cbind(1,as.matrix(books.data[, -7]))
+# Defining the response variable vector
+Y <- books.data$Average.Rating
+# Get mean vector for posterior
+betas.MLE <- solve(t(X) %*% X) %*% t(X) %*% Y
+# Get alpha for model precision
+alpha.pos <- (nrow(books.data - 7)/2)
+# Get alpha for model precision
+lambda.pos <- 0.5
+# Get model precision factor
+XT.X.inv <- solve(t(X) %*% X)
+```
+
+```{r}
+library(MASS)
+```
+
+
+```{r}
+# Setting a seed
+set.seed(2027)
+```
+
+```{r}
+# Function to draw samples from the posterior
+rposterior <- function(tau){
+  return(mvrnorm(1, betas.MLE, 1/tau * XT.X.inv))
+}
+```
+
+```{r}
+# Simulating precision values from its posterior
+taus.pos <- rgamma(1e5, alpha.pos, lambda.pos)
+```
+
+```{r}
+# Getting coefficients samples from their posterior for each value for precision
+posterior <- sapply(taus.pos, FUN = rposterior)
+```
+
+```{r}
+# X-axis labels for posterior plots
+x.labels <- c("Intercept", "Proportion of Unique adjectives", "Proportion of Unique verbs", "Proportion of noun verb adjective sentences", "Entropy of basic sentences", "Average sentence length", "Standard deviation of sentence lengths")
+# Colours for plots
+colours <- c("green", "yellow", "blue", "orange", "purple", "cyan","magenta")
+```
+
+```{r}
+# Function to plot the posteriors
+plot.posterior <- function(i){
+  # Getting samples for the current variable
+  pos.x <- posterior[i,]
+  # Plotting it as a histogram with the 95% confidence interval shown
+  hist(pos.x, xlab = x.labels[i], main = paste0(x.labels[i], " coefficient"), 
+       col = colours[i])
+  abline(v = c(quantile(pos.x, 0.025), quantile(pos.x, 0.975)), col = "black", 
+         lwd = 3)
+}
+```
+
+```{r}
+# Plotting each coefficient posterior plots and intervals
+sapply(c(1:7), FUN = plot.posterior)
+```
+
+```{r}
+for (i in 1:7){
+  # Print current sample label 
+  print(paste0(x.labels[i]))
+  # print current sample mean, standard deviation and 95% confidence interval
+  print(paste0("Mean: ", mean(posterior[i, ])))
+  print(paste0("SD: ", sd(posterior[i, ])))
+  print(paste0("95% CI: (", quantile(posterior[i, ], 0.025), ",", 
+               quantile(posterior[i, ], 0.975), ")"))
+  #  Output new lines
+  writeLines("\n\n")
+}
+```
+
+
+```{r}
+# Plotting the precision posterior
+hist(taus.pos, xlab = "Precision", main = "Model precision", col = "deepskyblue")
+```
+
+```{r}
+# Print sample label
+print("Precision")
+# Output mean, standard deviation and 95% confidence interval for tau sample
+print(paste0("Mean: ", mean(taus.pos)))
+print(paste0("SD: ", sd(taus.pos)))
+print(paste0("95% CI: (", quantile(taus.pos, 0.025), ",", 
+               quantile(taus.pos, 0.975), ")"))
+```
+
+
+```{r}
+# Getting the sampled model's predictions
+predictions <- X %*% posterior
+```
+
+```{r}
+# Function to take the mean of the different models predictions
+get.average.predictions <- function(i){
+  return(mean(predictions[i,]))
+}
+```
+
+```{r}
+# Averaging the sampled lines predictions for each explanatory observations
+average.predictions <- sapply(c(1:2086), FUN = get.average.predictions)
+```
+
+```{r}
+# Getting the raw residuals
+raw.residuals <- Y - average.predictions
+# Getting the MSE
+mse <- (1/2086)*sum(raw.residuals^2)
+# Outputting the MSE and RMSE
+print(paste0("MSE: ", mse))
+print(paste0("RMSE: ", sqrt(mse)))
+```
+
+```{r}
+# Getting the hat matrix
+H <- X %*% solve(t(X) %*% X) %*% t(X)
+```
+
+
+```{r}
+# Plotting the standardised residuals
+plot(average.predictions, raw.residuals/(mse * (1-diag(H))), xlab = 
+       "standardised residuals", ylab = "Predicted", 
+     main = "Residual plot of model")
+# Adding line at 0
+abline(h = 0, col = "red", lwd = 3)
+```
+
+```{r}
+# Plotting the normal qq-plot with fit
+qqnorm(raw.residuals)
+qqline(raw.residuals, col = "red", lwd = 3)
+```
+

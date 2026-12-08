@@ -1,0 +1,272 @@
+---
+title: "Project"
+output: pdf_document
+date: "2026-08-30"
+---
+
+```{r}
+rm(list = ls())
+```
+
+```{r}
+books.data <- read.csv("final_books_dataset.csv")
+books.data <- na.omit(books.data)
+head(books.data)
+```
+
+```{r}
+unique(books.data$Genre)
+```
+
+```{r}
+get.summaries <- function(data){
+  means <- rep(0, 7)
+  sds <- rep(0, 7)
+  medians <- rep(0, 7)
+  iqrs <- rep(0, 7)
+  maximums <- rep(0, 7)
+  minimums <- rep(0, 7)
+  for (i in c(1 : 7)){
+    means[i] <- mean(data[, i])
+    sds[i] <- sd(data[, i])
+    medians[i] <- median(data[, i])
+    iqrs[i] <- quantile(data[, i], 0.75) - quantile(data[, i], 0.25)
+  maximums[i] <- max(data[, i])
+  minimums[i] <- min(data[, i])
+  }
+summary.stats <- data.frame(mean = means, sd = sds, median = medians, IQR = iqrs, max = maximums, min = minimums)
+return(summary.stats)
+}
+```
+
+```{r}
+summary.stats <- get.summaries(books.data)
+```
+
+## Checking potential outliers
+
+```{r}
+library(ggplot2)
+```
+
+```{r}
+ggplot(data = books.data, aes(x = Average.Sentence.Length)) + geom_histogram(color = "black", fill = "blue") + labs(x = "Average Sentence Length", title = "Histogram of average sentence lengths")
+```
+
+```{r}
+ggplot(books.data, aes(x = Average.Sentence.Length)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Average Sentence Length", title = "Boxplot of average sentence lengths")
+```
+
+```{r}
+summary.stats[5, ]
+```
+
+```{r}
+books.data.large.sent.len <- books.data[books.data$Average.Sentence.Length > 200,]
+nrow(books.data.large.sent.len)
+books.data.large.sent.len
+```
+
+```{r}
+library(dplyr)
+```
+
+
+```{r}
+books.data <- books.data %>%
+  filter(!Etext_Number %in% c(9028, 26874, 62050))
+```
+
+```{r}
+ggplot(data = books.data, aes(x = Noun.Verb.Adjective)) + geom_histogram(color = "black", fill = "blue") + labs(x = "Proportion of noun + verb + adjective sentences", title = "Histogram of the proportion of noun+verb+adjective sentences") + theme(text = element_text(size = 10))
+```
+
+```{r}
+ggplot(books.data, aes(x = Noun.Verb.Adjective)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Proportion of noun + verb + adjective sentences", title = "Boxplot of the proportion of noun+verb+adjective sentences") + theme(text = element_text(size = 10))
+```
+
+```{r}
+summary.stats[3 ,]
+```
+
+```{r}
+books.data.nva.1 <- books.data[books.data$Noun.Verb.Adjective == 1 & books.data$Average.Sentence.Length <= 200,]
+books.data.nva.1
+```
+
+```{r}
+books.data <- books.data %>%
+  filter(!Etext_Number %in% c(12704, 12706, 12708, 12710, 12716))
+```
+
+```{r}
+ggplot(data = books.data, aes(x = SD.Sentence.Length)) + geom_histogram(color = "black", fill = "blue") + labs(x = "Standard deviation of sentences", title = "Histogram of the standard deviation of sentence lengths")
+```
+
+```{r}
+ggplot(books.data, aes(x = SD.Sentence.Length)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Standard deviation of sentences", title = "Boxplot of the standard deviation of sentence lengths")
+```
+
+```{r}
+summary.stats[6 ,]
+```
+
+```{r}
+books.data.sd.400 <- books.data[books.data$SD.Sentence.Length >= 400,]
+books.data.sd.400
+```
+
+```{r}
+books.data.sd.200 <- books.data[books.data$SD.Sentence.Length >= 200 & books.data$SD.Sentence.Length < 400 & books.data$Average.Sentence.Length <= 200 & books.data$Noun.Verb.Adjective != 1,]
+books.data.sd.200
+```
+
+## Plotting data
+
+```{r}
+summary.stats.new <- get.summaries(books.data)
+```
+
+```{r}
+ggplot(data = books.data, aes(x = Unique.Adjectives)) + geom_histogram(color = "black", fill = "blue") + labs(x = "Proportion of unique adjectives", title = "Histogram of the proportion of unique adjectives")
+```
+
+```{r}
+ggplot(books.data, aes(x = Unique.Adjectives)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Proportion of unique adjectives", title = "Boxplot of the proportion of unique adjectives")
+```
+
+
+```{r}
+summary.stats.new[1 ,]
+```
+
+```{r}
+ggplot(data = books.data, aes(x = Unique.Verbs)) + geom_histogram(color = "black", fill = "blue") + labs(x = "Proportion of unique verbs", title = "Histogram of unique verbs")
+```
+
+```{r}
+ggplot(books.data, aes(x = Unique.Verbs)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Proportion of unique verbs", title = "Boxplot of unique verbs")
+```
+
+
+```{r}
+summary.stats.new[2 ,]
+```
+
+```{r}
+ggplot(data = books.data, aes(x = Noun.Verb.Adjective)) + geom_histogram(color = "black", fill = "blue") + labs(x = "Proportion of noun+verb+adjective sentences", title = "Histogram of the proportion of noun+verb+adjective sentences") + theme(text = element_text(size = 10))
+```
+
+```{r}
+ggplot(books.data, aes(x = Noun.Verb.Adjective)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Proportion of noun+verb+adjective sentences", title = "Boxplot of the proportion of noun+verb+adjective sentences") + theme(text = element_text(size = 10))
+```
+
+
+```{r}
+summary.stats.new[3 ,]
+```
+
+```{r}
+ggplot(data = books.data, aes(x = Entropy.Sentences)) + geom_histogram(color = "black", fill = "blue") + labs(x = "Entropy of basic sentence structures used", title = "Histogram of the entropy of basic sentence structures used") + theme(text = element_text(size = 10))
+```
+
+```{r}
+ggplot(books.data, aes(x = Entropy.Sentences)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Entropy of basic sentence structures used", title = "Boxplot of the entropy of basic sentence structures used") + theme(text = element_text(size = 10))
+```
+
+
+```{r}
+summary.stats.new[4 ,]
+```
+
+```{r}
+ggplot(data = books.data, aes(x = Average.Sentence.Length)) + geom_histogram(color = "black", fill = "blue") + labs(x = "Average Sentence Length", title = "Histogram of average sentence lengths")
+```
+
+```{r}
+ggplot(books.data, aes(x = Average.Sentence.Length)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Average Sentence Length", title = "Boxplot of average sentence lengths")
+```
+
+
+```{r}
+summary.stats.new[5, ]
+```
+
+```{r}
+ggplot(data = books.data, aes(x = SD.Sentence.Length)) + geom_histogram(color = "black", fill = "blue") + labs(x = "Standard Deviation of sentence lengths", title = "Histogram of the standard deviation of sentence lengths")
+```
+
+```{r}
+ggplot(books.data, aes(x = SD.Sentence.Length)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Standard Deviation of sentence lengths", title = "Boxplot of the standard deviation of sentence lengths")
+```
+
+```{r}
+summary.stats.new[6 ,]
+```
+
+```{r}
+ggplot(data = books.data, aes(x = Average.Rating)) + geom_histogram(color = "black", fill = "blue", bins = 30) + labs(x = "Average rating", title = "Histogram of the average ratings")
+```
+
+```{r}
+ggplot(books.data, aes(x = Average.Rating)) + geom_boxplot(color = "black", fill = "blue") + labs(x = "Average rating", title = "Boxplot of the average ratings")
+```
+
+
+```{r}
+summary.stats.new[7 ,]
+```
+
+```{r}
+ggplot(data = books.data, aes(x = Genre)) + geom_bar() + 
+  theme(axis.text.x = element_text(angle = 90), text = element_text(size = 12))
+```
+
+```{r}
+table(books.data$Genre)
+```
+
+
+```{r}
+books.data.continuous <- books.data[, -c(8,9)]
+```
+
+```{r}
+books.data.cor <- as.data.frame(cor(books.data.continuous))
+books.data.cor
+```
+
+
+```{r}
+library(pheatmap)
+```
+
+```{r}
+pheatmap(cor(books.data.continuous), cluster_rows = F, cluster_cols = F)
+```
+
+```{r}
+pairs(books.data.continuous, upper.panel = NULL, col = "blue")
+```
+
+```{r}
+library(MASS)
+```
+
+```{r}
+books.scaled <- scale(books.data.continuous, center = TRUE, scale = TRUE)
+books.dist <- dist(books.scaled)
+```
+
+
+```{r}
+mds.books <- cmdscale(books.dist, k = 2)
+plot(mds.books[, 1], mds.books[, 2], main = "MDS plot of continuous books data set", xlab = "MDS 1", ylab = "MDS 2")
+```
+
+```{r}
+books.data <- books.data[, -9]
+write.csv(books.data, file = "books_final_cleaned.csv",
+          row.names = FALSE)
+```
+
