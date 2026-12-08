@@ -1,0 +1,2095 @@
+,Etext_Number,Title,Average_Rating,Genre
+10,11,alice's adventures in wonderland,3.9984967320261435,FP
+163,12,through the looking-glass,4.06,FP
+178,16,peter pan,4.095202702702703,FP
+329,20,paradise lost,3.82,R
+350,41,the legend of sleepy hollow,3.58,FP/R
+352,42,the strange case of dr. jekyll and mr. hyde,3.700000000000001,FP/MTC
+374,54,the marvelous land of oz,3.8300000000000014,FP
+387,55,the wonderful wizard of oz,3.97,FP
+390,57,aladdin and the magic lamp,3.5733333333333337,FP
+397,62,a princess of mars,3.8068421052631587,FP/MTC
+417,64,the gods of mars,3.86,FP
+428,68,the warlord of mars,3.86,FP
+433,72,"thuvia, maid of mars",3.75,FP
+439,78,tarzan of the apes,3.88,FP
+452,81,the return of tarzan,3.799999999999999,FP
+461,85,the beasts of tarzan,3.74,FP
+462,86,a connecticut yankee in king arthur's court,3.7599999999999985,FP
+515,90,the son of tarzan,3.77,FP
+517,92,tarzan and the jewels of opar,3.82,FP
+519,93,"tom sawyer, detective",3.57,MTC
+528,97,flatland: a romance of many dimensions,3.810000000000001,FP
+540,105,persuasion,4.130000000000001,R
+677,108,the return of sherlock holmes,4.296923076923077,MTC
+705,111,freckles,3.88,R
+708,113,the secret garden,3.52,MTC
+716,121,northanger abbey,3.7935999999999996,R
+842,123,at the earth's core,3.7599999999999993,FP
+845,125,a girl of the limberlost,4.139999999999999,YA
+868,128,the arabian nights entertainments,4.0233333333333325,FP
+881,139,the lost world,3.51,FP
+882,140,the jungle,4.034285714285715,MTC/YA
+889,141,mansfield park,3.8400000000000007,R
+1015,149,the lost continent,3.6820000000000004,FP
+1026,151,the rime of the ancient mariner,3.93,R
+1042,152,wild justice,3.75125,MTC/R
+1052,155,the moonstone,3.8973015873015875,MTC/R
+1117,158,emma,3.986842105263159,FP/R
+1326,159,the island of doctor moreau,3.7199999999999998,FP
+1357,163,flower fables,3.4599999999999995,FP
+1360,164,twenty thousand leagues under the sea,3.8644000000000007,FP
+1411,166,summer,3.5700000000000003,FP/R
+1416,169,the well at the world's end: a tale,3.81,FP
+1417,170,the haunted hotel: a mystery of modern venice,3.45,MTC
+1423,172,the haunted bookshop,3.6599999999999997,MTC
+1441,173,the insidious dr. fu manchu,3.38,MTC
+1446,175,the phantom of the opera,3.8575,MTC/R
+1451,177,the american,3.773333333333333,MTC
+1466,204,the innocence of father brown,3.860000000000001,MTC
+1497,219,heart of darkness,4.2,FP/R
+1532,223,the wisdom of father brown,3.89,MTC
+1544,225,at the back of the north wind,3.9014285714285712,FP
+1565,238,dear enemy,3.41,R
+1571,244,a study in scarlet,4.149999999999999,MTC
+1665,269,beasts and super-beasts,4.14,FP
+1682,283,the reef,3.8572727272727265,FP/R
+1707,289,the wind in the willows,4.27,FP
+1709,291,the golden age,3.69,FP
+1715,297,the flirt,3.445,R
+1726,305,the count's millions,4.03,MTC
+1735,313,children of the night,3.5250000000000004,FP/MTC
+1757,325,phantastes: a faerie romance for men and women,3.96,FP
+1762,330,where there's a will,3.7383333333333333,FP/MTC/R
+1774,331,the mucker,3.85,FP
+1788,345,dracula,3.9804705882352933,FP/YA
+2046,349,the harvester,3.11,R
+2052,355,the parasite: a story,3.62,FP
+2060,363,the oakdale affair,3.61,MTC
+2081,384,the lost prince,3.9200000000000004,FP/MTC/R
+2090,388,the crossing,3.8992857142857145,MTC/YA
+2104,389,the great god pan,3.748695652173913,FP/YA
+2130,393,the blue lagoon: a romance,3.57,R
+2134,396,"the lady, or the tiger?",3.9599999999999995,FP
+2141,401,blix,3.46,R
+2143,403,soldiers of fortune,4.47,MTC
+2158,419,the magic of oz,3.94,FP
+2162,421,kidnapped,3.856363636363636,MTC/R
+2182,431,the fortune hunter,3.38,MTC/R
+2186,432,the ambassadors,3.53,FP/R
+2189,434,the circular staircase,3.655789473684211,MTC
+2215,442,love songs,3.4899999999999998,MTC/R
+2223,446,a book of remarkable criminals,3.26,MTC
+2237,459,the white people,3.7133333333333334,FP
+2253,470,heretics,4.3,MTC
+2268,485,the road to oz,3.77,FP
+2286,496,the little lame prince,3.8299999999999996,FP
+2298,503,the blue fairy book,4.054444444444445,FP
+2317,514,little women,3.954285714285715,YA
+2326,517,the emerald city of oz,3.8800000000000012,FP
+2332,519,a kidnapped santa claus,3.27,FP
+2336,520,the life and adventures of santa claus,3.900000000000001,FP
+2372,537,tales of terror and mystery,4.184444444444444,MTC
+2383,540,the red fairy book,4.16,FP
+2393,546,under the andes,2.86,FP/MTC
+2397,547,baron trigault's vengeance,4.07,MTC
+2401,551,the land that time forgot,3.84,FP
+2404,553,out of time's abyss,3.64,FP
+2408,556,rewards and fairies,3.8299999999999996,FP
+2411,557,puck of pook's hill,3.89,FP
+2419,558,the thirty-nine steps,3.5953846153846145,MTC
+2458,559,greenmantle,3.7993333333333323,FP/MTC
+2473,560,mr. standfast,3.86,MTC
+2479,564,the mystery of edwin drood,3.6599999999999997,MTC
+2523,583,the woman in white,3.9800000000000004,MTC
+2601,589,catriona,3.77,R
+2618,604,gulliver of mars,2.99,FP
+2621,605,pellucidar,3.78,FP
+2655,640,the yellow fairy book,4.17,FP
+2663,641,the violet fairy book,4.15,FP
+2668,644,the haunted man and the ghost's bargain,3.28,FP
+2689,658,the fall of troy,3.58,R
+2729,697,the light princess,4.01,FP
+2740,701,the king of the golden river,3.76,FP
+2745,703,lucasta,4.0,R
+2748,706,the amateur cracksman,3.5699999999999994,MTC
+2753,707,raffles: further adventures of the amateur cracksman,3.75,MTC
+2755,708,the princess and the goblin,4.0,FP
+2776,709,the princess and curdie,4.0600000000000005,FP
+2820,748,the brother of daphne,3.54,MTC
+2837,765,the moon pool,3.364545454545455,FP/MTC
+2850,768,wuthering heights,3.830078431372548,R
+3114,778,five children and it,3.8799999999999994,FP
+3136,786,hard times,3.98,R
+3141,791,the princess,4.091428571428572,FP/R
+3157,809,holiday romance,3.0,R
+3173,829,gulliver's travels into several remote nations of the world,3.56,FP
+3178,834,the memoirs of sherlock holmes,4.319999999999999,MTC
+3210,836,the phoenix and the carpet,4.05,FP
+3213,837,the story of the amulet,3.98,FP
+3233,856,dreams,3.6749999999999994,FP/R/YA
+3240,860,baby mine,3.65,R
+3243,863,the mysterious affair at styles,3.9799999999999986,MTC
+3306,873,a house of pomegranates,3.9200000000000004,FP
+3312,875,the duchess of padua,3.52,R
+3325,887,intentions,3.49,YA
+3336,897,the rose and the ring,3.86,FP
+3364,924,to be read at dusk,3.66,FP
+3370,927,the lamplighter,3.1299999999999994,MTC
+3386,942,green mansions: a romance of the tropical forest,3.74,FP
+3389,945,dust,3.574,FP/MTC/R/YA
+3423,955,the patchwork girl of oz,3.89,FP
+3425,956,tik-tok of oz,3.8299999999999996,FP
+3427,957,the scarecrow of oz,3.8299999999999996,FP
+3453,981,beowulf,3.4248571428571437,FP
+3557,1024,the wrecker,3.825,MTC/YA
+3562,1028,the professor,3.76375,MTC/R
+3579,1038,style,3.4459999999999993,R/YA
+3607,1062,first project gutenberg collection of edgar allan poe,4.19,MTC
+3608,1063,the cask of amontillado,4.090000000000001,MTC
+3619,1065,the raven,3.8600000000000008,FP/R
+3635,1081,dead souls,3.654000000000001,FP/MTC
+3662,1099,the riverman,3.8250000000000006,FP/MTC
+3680,1112,the tragedy of romeo and juliet,3.74,R
+3684,1113,a midsummer night's dream,3.94,FP
+3766,1121,as you like it,3.69,R
+3780,1135,the tempest,4.14,R
+3788,1142,typhoon,3.7125000000000004,MTC
+3802,1153,the chessmen of mars,3.82,FP
+3804,1155,the secret adversary,3.816511627906976,MTC
+3850,1159,fire-tongue,3.05,MTC
+3851,1160,the game,3.9248000000000003,FP/MTC/R/YA
+3878,1163,adventure,3.87,FP
+3882,1167,a strange disappearance,3.4600000000000004,MTC
+3890,1170,anabasis,3.72,FP
+3891,1171,the apology,3.42,MTC/R
+3903,1182,dope,3.565,MTC
+3907,1183,the return of dr. fu-manchu,3.61,MTC
+3915,1188,the lair of the white worm,2.89,FP
+3922,1189,the message,3.5566666666666666,FP/R
+3931,1196,the purse,3.86,MTC
+3939,1204,cabin fever,3.477894736842105,FP/MTC/R
+3960,1207,nada the lily,3.89,FP
+3965,1210,kwaidan: stories and studies of strange things,3.93,FP
+3978,1218,the adventures of jimmie dale,4.11,MTC
+3992,1232,the prince,3.901666666666666,FP/MTC/R
+4010,1245,night and day,3.6033333333333335,FP/MTC/R
+4019,1249,anthem,4.11,R
+4027,1258,ten years later,4.12,R
+4032,1263,the glimpses of the moon,3.86,MTC
+4035,1266,lavender and old lace,3.54,R
+4037,1267,kai lung's golden hours,3.97,FP
+4038,1268,the mysterious island,4.08,FP
+4079,1289,three ghost stories,3.3528571428571428,FP/MTC
+4099,1303,the scapegoat,3.932222222222223,FP/MTC
+4133,1329,a voyage to arcturus,3.619999999999999,FP
+4146,1332,peter pan in kensington gardens,3.9499999999999997,FP
+4165,1342,pride and prejudice,4.246360655737705,R
+4501,1374,vendetta,3.7978571428571426,FP/MTC/R/YA
+4516,1376,"the little white bird; or, adventures in kensington gardens",3.91,FP
+4517,1377,the talisman,3.9095000000000004,FP/R/YA
+4546,1387,mother,4.27,MTC/R/YA
+4556,1394,the holly-tree,2.98,R
+4563,1401,tarzan the untamed,3.81,FP
+4600,1438,no name,3.9,MTC
+4622,1447,the illustrious prince,3.5,MTC
+4688,1513,romeo and juliet,3.6955000000000013,FP/R
+4881,1533,macbeth,4.0,MTC
+4901,1551,a cathedral courtship,3.42,R
+4904,1554,adieu,3.42,MTC/R
+4907,1556,the marriage contract,3.3575,R
+4917,1563,the crystal stopper,3.98,MTC
+4925,1571,critias,3.5099999999999993,FP
+4941,1583,options,3.88,FP/YA
+4944,1585,the wrong box,3.62,MTC
+4949,1586,man and wife,3.7771428571428567,MTC/R
+4966,1597,andersen's fairy tales,4.080625,FP
+4985,1601,the breaking point,3.71,FP/MTC/R
+4996,1605,the crock of gold,4.06,FP
+5014,1620,the lion and the unicorn,4.04,FP/R
+5016,1621,miss or mrs.?,3.46,MTC
+5017,1622,the law and the lady,3.7899999999999996,MTC
+5024,1623,the new magdalen,3.66,MTC
+5025,1624,the two destinies,3.71,MTC
+5026,1625,the frozen deep,3.44,MTC
+5028,1626,after dark,3.913529411764705,FP/MTC/R/YA
+5046,1628,my lady's money,3.61,MTC
+5056,1638,the new revelation,3.09,FP
+5058,1639,eve and david,3.81,R
+5059,1640,lilith: a romance,3.9,FP
+5080,1661,the adventures of sherlock holmes,4.294899999999999,MTC
+5189,1671,when a man marries,3.7800000000000002,MTC
+5209,1685,the mystery of the yellow room,3.6899999999999995,MTC
+5220,1686,the secret of the night,3.44,MTC
+5227,1693,dangerous days,3.61,MTC
+5230,1695,the man who was thursday: a nightmare,3.8499999999999988,MTC
+5253,1696,the club of queer trades,3.8799999999999994,MTC
+5265,1703,dead men tell no tales,3.0,MTC
+5283,1720,the man who knew too much,3.59,MTC
+5291,1721,the trees of pride,3.67,MTC
+5295,1724,finished,3.745,R
+5297,1725,heart of the west,4.08,R
+5324,1751,twilight land,3.62,FP
+5326,1753,swan song,4.135652173913044,FP/MTC/R
+5349,1754,the sea-gull,3.92,R
+5553,1787,hamlet,3.3033333333333332,YA
+5560,1793,othello,3.59,YA
+5580,1810,a second home,3.56,R
+5584,1814,the agony column,3.77,MTC
+5588,1818,the spy,3.73,MTC
+5589,1819,the messengers,3.35,FP/YA
+5594,1821,a charmed life,3.95,FP
+5595,1822,the amateur,3.6025,MTC
+5608,1832,the case of the lamp that went out,3.52,MTC
+5611,1833,the case of the registered letter,2.9,MTC
+5614,1836,the case of the golden bullet,2.69,MTC
+5627,1849,the yellow crayon,3.61,MTC
+5628,1850,old christmas,3.71,R
+5629,1851,the woman in the alcove,3.38,MTC
+5636,1857,initials only,3.16,MTC
+5649,1869,the man in lower ten,3.5799999999999996,MTC
+5657,1872,the red house mystery,3.6299999999999994,MTC
+5681,1876,the shape of fear,3.87,MTC
+5693,1888,the bittermeads mystery,3.43,MTC
+5700,1895,armadale,3.8835714285714293,MTC
+5715,1897,the seventh man,4.94,MTC/R
+5723,1902,the old peabody pew: a christmas romance of a country church,3.41,R
+5729,1908,her prairie knight,3.74,R
+5737,1917,the queen of hearts,3.5160000000000005,MTC/R
+5747,1923,the poisoned pen,3.15,MTC
+5756,1931,the zeppelin's passenger,3.45,MTC
+5764,1938,resurrection,3.766875,FP/MTC/R
+5801,1960,sight unseen,3.8117391304347827,FP/MTC/R/YA
+5826,1963,the confession,3.8575,MTC/R
+5863,1970,a poor wise man,3.57,MTC
+5868,1975,the legacy of cain,3.63,MTC
+5894,2006,a fair penitent,2.98,MTC
+5901,2012,the children,2.62,MTC
+5902,2013,the pit-prop syndicate,3.05,MTC
+5903,2014,the lodger,3.6792307692307697,MTC/R
+5919,2018,the library,3.57,FP/MTC/R
+5926,2019,the bat,3.5763636363636375,MTC
+5956,2028,the yellow claw,3.37,MTC
+5970,2042,something new,3.9,R
+5996,2066,wildfire,3.9007142857142862,FP/MTC/R/YA
+6013,2070,to the last man,3.75,R
+6016,2072,michael,3.71,R
+6029,2084,the way of all flesh,4.11,FP
+6041,2097,the sign of the four,3.9499999999999993,MTC
+6058,2098,a thief in the night: a book of raffles' adventures,3.7,MTC
+6082,2123,the crime of sylvestre bonnard,3.71,MTC
+6085,2126,the quest of the sacred slipper,3.44,MTC
+6088,2127,paul and virginia,3.78,R
+6093,2130,utopia,3.86076923076923,FP/MTC
+6144,2172,that mainwaring affair,3.28,MTC
+6147,2175,you never can tell,3.435,R/YA
+6166,2197,the gambler,3.95,R
+6287,2247,twelfth night,3.45,R
+6414,2271,he fell in love with his wife,4.09,R
+6432,2287,havoc,3.8416666666666663,MTC/R/YA
+6446,2290,twenty-two goblins,3.11,FP
+6455,2299,pandora,3.8526666666666656,FP/MTC/R
+6487,2324,a house to let,3.6,MTC
+6503,2343,the adventure of wisteria lodge,3.92,MTC
+6505,2344,the adventure of the cardboard box,3.73,MTC
+6509,2345,the adventure of the red circle,3.74,MTC
+6510,2346,the adventure of the bruce-partington plans,3.87,MTC
+6512,2347,the adventure of the dying detective,4.04,MTC
+6514,2348,the disappearance of lady frances carfax,3.83,MTC
+6516,2349,the adventure of the devil's foot,3.99,MTC
+6526,2358,the after house,3.376,FP/MTC
+6537,2360,the riddle of the sands,3.6300000000000012,MTC
+6576,2387,the voice,3.9829999999999997,FP/R/YA
+6598,2400,"vikram and the vampire: classic hindu tales of adventure, magic, and romance",3.73,FP
+6605,2417,okewood of the secret service,3.71,MTC
+6607,2421,the beggar's opera,3.7900000000000005,MTC
+6623,2435,the crimson fairy book,4.16,FP
+6639,2451,caught in the net,3.71,MTC
+6641,2453,beyond,3.783333333333333,FP/R
+6650,2454,the silent bullet,3.33,MTC
+6662,2465,carmen,3.5625000000000013,R/YA
+6680,2472,white lies,3.7900000000000005,MTC/R/YA
+6710,2486,queer little folks,3.35,FP
+6711,2487,cross roads,4.196666666666666,MTC/YA
+6716,2490,lamia,4.25,FP
+6774,2549,the doom of the griffiths,3.54,MTC
+6793,2568,trent's last case,3.7599999999999993,MTC
+6801,2571,peace,4.044,FP
+6825,2591,grimms' fairy tales,4.12470588235294,FP
+6867,2618,a house-boat on the styx,3.69,FP
+6886,2640,st. martin's summer,3.8,R
+6888,2642,back home,3.77625,R/YA
+6939,2688,the clue of the twisted candle,3.47,MTC
+6950,2697,the guardian angel,3.96,FP/R
+6975,2721,eric brighteyes,3.8,FP
+6977,2722,morning star,3.414,FP/R
+6994,2736,the champdoce mystery,3.68,MTC
+7019,2762,the brethren,3.7199999999999998,MTC
+7034,2763,the world's desire,3.53,FP
+7057,2786,jack and jill,3.860000000000001,MTC/YA
+7063,2787,an old-fashioned girl,4.03,R
+7079,2802,ramona,3.61,YA
+7084,2807,to have and to hold,3.734166666666667,R
+7124,2825,undine,3.6838461538461544,FP/YA
+7148,2841,the ivory child,3.85,FP
+7159,2852,the hound of the baskervilles,4.086282051282052,MTC
+7245,2861,the sleuth of st. james's square,3.24,MTC
+7252,2868,the green mummy,3.12,MTC
+7266,2883,the gold bag,3.48,MTC
+7272,2892,irish fairy tales,3.6533333333333338,FP
+7278,2893,the wizard,3.385,FP
+7296,2911,justice,3.6625,FP/MTC/R
+7353,2950,the midnight queen,3.53,FP
+7411,3011,the lady of the lake,4.27,FP
+7414,3013,the birds,3.8183333333333334,MTC
+7431,3026,north of boston,3.56,MTC
+7436,3027,the orange fairy book,4.19,FP
+7453,3044,desperate remedies,3.56,R
+7465,3055,the wood beyond the world,3.65,FP
+7560,3075,the return,4.01125,FP/MTC/R
+7602,3094,red eve,3.6,R
+7661,3153,the virgin of the sun,3.83,R
+7662,3154,the surprising adventures of baron munchausen,3.8600000000000003,FP
+7667,3155,she,3.5892,FP/R
+7705,3169,the pursuit of the house-boat,3.29,FP
+7713,3177,roughing it,3.3233333333333337,R
+7718,3180,a double barrelled detective story,3.240000000000001,MTC
+7725,3181,the stolen white elephant,3.35,MTC
+7729,3183,the facts concerning the recent carnival of crime in connecticut,3.84,MTC
+7753,3207,leviathan,3.7566666666666664,MTC/YA
+7760,3230,the counterpane fairy,4.29,FP
+7796,3266,miss billy,3.53,R
+7816,3282,the brown fairy book,4.13,FP
+7823,3289,the valley of fear,3.9800000000000013,MTC
+7860,3304,the machine,3.3899999999999997,FP/MTC
+7874,3317,now it can be told,3.61,R
+7892,3336,within an inch of his life,3.65,MTC
+8009,3454,the lilac fairy book,4.12,FP
+8010,3457,the man of the forest,3.98,R
+8019,3464,tish,3.81,MTC
+8032,3474,jeremy,3.33,YA
+8033,3475,the efficiency expert,2.88,R
+8037,3479,the metal monster,3.14,FP
+8054,3495,the king of ireland's son,4.28,FP
+8085,3527,the blue moon,4.42,FP
+8094,3536,the enchanted castle,3.805,FP
+8202,3633,jezebel's daughter,3.75,MTC
+8206,3634,the guilty river,3.32,MTC
+8210,3638,the devil's disciple,3.8066666666666666,MTC
+8231,3659,the rosary,3.9799999999999986,R
+8261,3687,the ruby of kishmoor,3.32,FP
+8274,3700,the courtship of susan bell,3.38,R
+8276,3702,foul play,3.645,MTC/R
+8298,3713,aaron trow,3.05,MTC
+8403,3781,the jewel of seven stars,3.4,FP
+8414,3782,huntingtower,3.86,MTC
+8439,3802,the lerouge case,3.61,MTC
+8440,3803,file no. 113,3.59,MTC
+8466,3828,simon the jester,3.43,R
+8592,3953,cinq-mars,3.28,R
+8642,4002,the honor of the name,3.63,MTC
+8653,4014,arsène lupin,3.85,MTC
+8657,4018,japanese fairy tales,3.7588888888888885,FP
+8673,4026,the first man,3.15,FP
+8695,4047,the leavenworth case,3.52,MTC
+8732,4081,the alchemist,3.524285714285714,FP/MTC
+8746,4082,the barrier,4.196666666666666,FP/MTC
+8874,4211,the treasure,3.475,FP/R
+8884,4218,sisters,3.697857142857143,MTC/R
+8902,4223,the mystery of a hansom cab,3.56,MTC
+8962,4275,ruth,4.235,R/YA
+8964,4276,north and south,4.129999999999999,R
+9059,4327,the valley of decision,4.14,FP
+9090,4358,the sea fairies,3.7400000000000007,FP
+9103,4366,can such things be?,3.79,FP
+9262,4531,the secret passage,3.35,MTC
+9300,4590,after the storm,3.704444444444444,FP/MTC/R
+9331,4605,basil,3.69,MTC
+9367,4637,angel island,3.71,FP
+9401,4676,outpost,3.63,MTC
+9412,4687,saturday's child,3.9940000000000007,MTC/R
+9430,4702,the flaming forest,3.86,MTC
+9470,4745,at the villa rose,3.28,MTC
+9493,4766,windows,3.395,FP/R
+9495,4767,the mayor's wife,3.41,MTC
+9518,4794,dawn,3.4525,R/YA
+9642,4916,undertow,3.7461290322580645,FP/MTC/R/YA
+9699,4946,madame midas,3.42,MTC
+9838,5070,the doctor's dilemma,3.15,R
+9843,5076,the spoilers,3.66,MTC
+9851,5086,rainbow's end,3.779,MTC/R
+9871,5100,alaeddin and the enchanted lamp,3.64,FP
+9890,5121,dark hollow,3.8642857142857148,FP/MTC
+9927,5150,the ear in the wall,3.17,MTC
+9928,5151,the exploits of elaine,3.17,MTC
+9940,5162,agatha webb,3.2999999999999994,MTC
+9944,5164,the beetle: a mystery,3.51,MTC
+9986,5200,metamorphosis,4.59,FP/R
+10004,5217,tales,4.37,FP
+10015,5228,"ayesha, the return of she",3.75,FP
+10050,5265,the ball and the cross,4.01,FP
+10056,5268,courts and criminals,2.57,MTC
+10058,5270,the film mystery,3.28,MTC
+10091,5302,the land of the blue flower,3.77,FP
+10098,5308,the paradise mystery,3.36,MTC
+10106,5314,household tales by brothers grimm,3.91,FP
+10126,5339,peter schlemihl,3.65,FP
+10222,5435,the stillwater tragedy,3.52,MTC
+10223,5436,hyperion,4.21,FP
+10237,5437,an original belle,4.26,R
+10404,5604,getting married,3.06,R
+10413,5615,the pink fairy book,4.11,FP
+10418,5617,the bobbsey twins in washington,3.74,MTC
+10458,5660,mary louise,3.43,MTC
+10475,5676,a double story,4.25,FP
+10496,5697,tales of chinatown,3.76,MTC
+10508,5707,the boy scout aviators,3.0,YA
+10541,5743,the evil shepherd,3.5400000000000005,MTC
+10545,5745,she and allan,3.65,FP
+10546,5746,the ancient allan,3.8,FP
+10594,5795,the secret rose,4.01,R
+10613,5815,the great impersonation,3.91,MTC
+10630,5829,the moneychangers,3.8449999999999998,MTC
+10652,5848,the flyers,4.04,FP
+10677,5873,farewell,3.57,R
+10685,5883,the flying saucers are real,3.77,FP
+10701,5898,jess,3.68,R
+10756,5952,the bobbsey twins in the great west,3.85,MTC
+10803,6001,polly of pebbly pit,3.55,YA
+10866,6065,the perils of pauline,3.9,R
+10888,6087,the vampyre; a tale,3.3099999999999996,FP
+10938,6133,"the extraordinary adventures of arsène lupin, gentleman-burglar",3.91,MTC
+10966,6159,vicky van,4.13,MTC
+11111,6304,without prejudice,3.32,MTC
+11117,6310,the pastor's son,3.17,R/YA
+11181,6379,the net,4.0,R
+11184,6382,bat wing,3.3,MTC
+11310,6520,the crescent moon,3.0,R
+11313,6523,the post office,3.6,MTC
+11639,6538,"20,000 leagues under the sea",3.864705882352941,FP
+11701,6563,the blunderer,3.74,MTC
+11809,6686,the gardener,3.5600000000000005,R/YA
+11834,6709,a strange manuscript found in a copper cylinder,3.31,FP
+11862,6742,the school for husbands,3.14,R
+11868,6746,the grey fairy book,4.11,FP
+11904,6782,the robbers,3.73,MTC
+11927,6805,the mill mystery,3.25,MTC
+11933,6809,the doctor's daughter,3.59,R
+11977,6864,average jones,3.32,MTC
+12026,6917,the gerrard street mystery and other weird tales,3.17,MTC
+12061,6955,the prince and betty,3.4900000000000007,R
+12112,7008,the city of fire,3.94,R
+12116,7011,the flood,3.485,MTC
+12180,7074,beauty and the beast,3.829130434782609,FP/R
+12276,7128,indian fairy tales,3.5,FP
+12296,7145,the book of the dead,3.9589999999999987,FP/MTC
+12358,7208,kathleen,3.43,R
+12364,7214,pan,3.9,FP/MTC/R
+12418,7277,the green fairy book,4.19,FP
+12443,7307,the precipice,3.475,FP/MTC
+12471,7352,first and last,3.92,R
+12479,7359,indian summer,3.4799999999999995,MTC/R/YA
+12494,7371,a sicilian romance,3.3299999999999996,R
+12506,7380,alone,3.8061538461538467,FP/MTC/R/YA
+12537,7401,a crystal age,3.04,FP
+12549,7416,the thirteen,3.04,FP/MTC
+12561,7424,the wishing-ring man,4.07,R
+12576,7439,english fairy tales,3.670000000000001,FP
+12584,7444,psyche,3.7000000000000006,FP
+12595,7463,darkness and dawn,3.83,FP
+12596,7464,the adventures of sally,3.759999999999999,R
+12613,7477,the book of wonder,4.03,FP
+12626,7488,"celtic tales, told to the children",3.45,FP
+12651,7517,sanctuary,3.885945945945946,FP/MTC/R/YA
+12937,7768,the adventures of ulysses,3.45,FP
+12940,7773,diamond dust,3.99,MTC
+12953,7788,blindfolded,3.6675,MTC/R
+12977,7811,the war romance of the salvation army,3.6,R
+13002,7838,fifty-one tales,3.86,FP
+13016,7849,the trial,3.903571428571429,MTC/YA
+13061,7884,in the fog,3.5742857142857143,MTC
+13068,7885,celtic fairy tales,3.9,FP
+13073,7890,blind love,3.7099999999999995,MTC/R
+13079,7891,the dead alive,3.53,MTC
+13084,7893,hide and seek,3.769166666666667,FP/MTC/R/YA
+13132,7894,the fallen leaves,3.66,MTC
+13195,7964,the mystery of cloomber,3.61,MTC
+13205,7971,the fugitive,3.6375,MTC
+13227,7991,the storm,4.19375,FP/MTC/R
+13354,8121,ghosts,3.938,FP/MTC/YA
+13370,8129,a dreamer's tales,4.0600000000000005,FP
+13379,8134,together,3.5,R
+13389,8143,the shadow of the east,3.31,R
+13422,8180,a phantom lover,3.44,R
+13425,8183,time and the gods,3.9325,FP
+13432,8188,the mysterious key and what it opened,3.49,MTC
+13436,8189,the bride,3.876666666666667,R/YA
+13628,8377,the water ghost and others,3.56,FP/MTC
+13636,8384,pauline's passion and punishment,3.02,R
+13639,8387,hunger,3.5411111111111118,FP/MTC/R/YA
+13663,8395,the gods of pegana,3.9400000000000004,FP
+13712,8441,between friends,3.84,R
+13734,8455,the saint,4.26,MTC/R
+13772,8492,the king in yellow,3.4,FP
+13775,8496,the quest,3.4600000000000004,FP/MTC/R
+13850,8569,the far horizon,3.88,FP
+13879,8599,fairy tales from the arabian nights,3.77,FP
+14041,8618,the parasite,3.4259999999999997,FP
+14046,8619,round the red lamp,3.59,MTC
+14194,8634,his last bow,4.2175,MTC
+14302,8655,"the book of the thousand nights and one night, volume i",3.99,FP
+14315,8668,revenge!,3.5,MTC
+14319,8673,a columbus of space,3.27,FP
+14355,8713,a man of means,2.82,R
+14453,8771,jurgen: a comedy of justice,3.93,FP
+14462,8778,the water of the wondrous isles,3.97,FP
+14585,8883,a love story,4.34,R
+14599,8899,three weeks,3.21,R
+14603,8902,the flight of the shadow,4.09,FP
+14618,8924,home again,3.7944444444444443,R
+14632,8933,popular tales from the norse,3.7000000000000006,FP
+14654,8954,lady audley's secret,3.729999999999999,MTC
+14801,9028,the mysterious stranger,3.865,FP/R
+14831,9052,the golden calf,3.75,MTC
+14833,9055,bad medicine,3.6725000000000003,MTC/R
+14860,9087,eleanor,3.729999999999999,FP
+14900,9147,moby dick,4.14,R
+15011,9272,gulliver's travels,3.5607500000000005,FP
+15091,9273,a modest proposal,2.69,R
+15163,9297,the orange-yellow diamond,3.4,MTC
+15199,9338,the secret agent,3.56,MTC
+15222,9355,the rescue,4.08,R
+15247,9362,birds of prey,3.84,FP/MTC/R
+15260,9368,welsh fairy tales,3.67,FP
+15267,9376,the forest,3.76,FP
+15361,9470,his hour,3.48,R
+15363,9471,the vicar's daughter,3.8939999999999997,R
+15390,9498,the trespasser,3.97,MTC
+15396,9499,the dream,3.629,FP/MTC/R/YA
+15408,9502,the room in the dragon volant,3.44,MTC
+15893,9635,the end of her honeymoon,3.62,MTC
+15911,9664,an amiable charlatan,3.69,MTC
+16044,9749,the highwayman,3.853333333333334,FP/MTC/R
+16086,9786,love's shadow,4.42,FP/R
+16106,9806,mr. justice raffles,3.64,MTC
+16109,9807,scarhaven keep,3.63,MTC
+16111,9808,the loudwater mystery,3.51,MTC
+16113,9809,the price of things,3.44,R
+16116,9812,i spy,4.12,R
+16132,9832,the crimson blind,4.0,MTC
+16134,9834,the talleyrand maxim,3.56,MTC
+16149,9851,love at second sight,3.563333333333334,R/YA
+16156,9853,the mystery of the four fingers,2.97,MTC
+16170,9869,the confession of a child of the century,3.7,R
+16172,9871,the avenger,3.4299999999999993,MTC
+16199,9902,the middle of things,3.81,MTC
+16224,9925,black jack,3.748333333333333,FP/R
+16258,9957,the personal touch,3.29,YA
+16265,9964,the centaur,3.465,FP
+16282,9983,wylder's hand,3.42,MTC
+16302,10002,the house on the borderland,3.6599999999999997,FP
+16322,10004,the warriors,3.5966666666666662,MTC
+16330,10007,carmilla,3.829999999999998,FP
+16414,10029,the hunt ball mystery,3.22,MTC
+16448,10068,the power and the glory,3.55,R
+16463,10082,the hampstead mystery,3.24,MTC
+16464,10083,the house of the whispering pines,3.51,MTC
+16484,10102,the czar's spy: the mystery of a silent love,3.48,MTC
+16492,10110,the postmaster's daughter,3.49,MTC
+16503,10123,aunt jane's nieces,3.66,YA
+16507,10127,abducted to oz,2.0,FP
+16530,10150,dracula's guest,3.755555555555555,FP
+16660,10296,"swing low, sweet chariot",3.45,MTC
+16685,10321,dragon's blood,4.0,FP
+16701,10337,lady into fox,3.71,FP
+16709,10342,the velvet glove,3.54,R
+16734,10371,the cinema murder,3.61,MTC
+16737,10373,the middle temple murder,3.6700000000000004,MTC
+16745,10377,the evil guest,3.16,MTC
+16793,10430,trips to the moon,3.85,FP
+16805,10440,tutt and mr. tutt,3.77,MTC
+16809,10443,the rayner-slade amalgamation,3.63,MTC
+16825,10459,the celtic twilight,4.06,FP
+16888,10528,i heard the bells on christmas day,4.35,FP
+16894,10534,the double traitor,3.47,MTC
+16898,10538,hyacinth,4.14,R
+16916,10556,the old man in the corner,3.52,MTC
+16967,10607,the real mother goose,3.66,FP/R
+17016,10651,shenandoah,5.0,R
+17027,10662,the night land,3.63,FP
+17068,10709,prince zaleski,2.98,MTC
+17112,10755,the broken road,3.496,R/YA
+17127,10767,courage,4.32,R
+17163,10806,the sword of welleran and other stories,4.07,FP
+17183,10832,"carnacki, the ghost finder",3.78,FP/MTC
+17229,10869,the abandoned room,3.51,MTC
+17261,10897,the wendigo,3.89,FP
+17308,10943,elusive isabel,3.17,MTC
+17323,10959,the visits of elizabeth,3.42,R
+17388,11027,grimm's fairy stories,4.08,FP
+17406,11043,midnight,3.8122222222222217,FP/MTC/R/YA
+17443,11045,the ghost ship,3.47,FP
+17467,11074,the damned,3.714166666666666,FP/MTC/R/YA
+17528,11127,the case of jennie brice,3.5399999999999996,MTC
+17534,11128,the red thumb mark,3.78,MTC
+17560,11153,no hero,4.044,MTC/R
+17603,11195,alcatraz,4.39,YA
+17642,11240,the apartment next door,3.07,MTC
+17654,11252,"martin hewitt, investigator",3.28,MTC
+17699,11304,the lake,3.645454545454545,FP/MTC
+17719,11319,the fairy godmothers and other tales,3.34,FP
+17772,11373,through the wall,3.33,MTC
+17776,11377,the man whom the trees loved,3.82,FP
+17834,11438,the willows,4.11125,FP/YA
+17861,11451,the rome express,2.79,MTC
+17890,11482,deep waters,3.7828571428571425,FP/MTC/R/YA
+17905,11493,the blotting book,3.32,MTC
+18038,11640,love and mr. lewisham,3.45,R
+18146,11765,between you and me,3.7271428571428564,MTC/R/YA
+18251,11869,venetia,4.027499999999999,FP/R
+18277,11876,the three sisters,3.16,FP/R
+18297,11900,elizabeth visits america,2.73,R
+18309,11913,mr. meeson's will,3.75,R
+18357,11970,wife in name only,3.48,R
+18376,11988,the human chord,3.56,FP
+18398,12015,love under fire,3.5233333333333334,R
+18412,12027,crime: its cause and treatment,3.5,MTC
+18554,12187,the mystery of 31 new inn,3.72,MTC
+18559,12192,the long shadow,3.4299999999999997,MTC/R
+18604,12229,who goes there?,3.45,MTC
+18613,12239,dead men's money,3.42,MTC
+18672,12314,"ashton-kirk, investigator",3.48,MTC
+18695,12341,against the grain,4.25,YA
+18701,12346,a roman singer,3.7,R
+18704,12349,the secret city,3.89,FP/YA
+18784,12441,the house of a thousand candles,3.6800000000000006,MTC
+18802,12461,castles in the air,3.7600000000000002,R
+18825,12484,the knave of diamonds,3.49,R
+18842,12509,the moon rock,3.58,MTC
+18851,12516,the way of an eagle,3.41,R
+18900,12570,"starr, of the desert",4.0,R
+18919,12590,the shadow of the rope,3.45,MTC
+18944,12621,the book of dreams and ghosts,3.37,FP
+18999,12683,christine,3.729999999999999,MTC
+19060,12704,briar rose,3.320909090909091,FP/R/YA
+19072,12706,"the mouse, the bird and the sausage",2.78,FP
+19074,12708,rumpelstiltskin,3.72,MTC
+19076,12710,rapunzel,3.3259999999999996,FP/R/YA
+19098,12716,dedication,3.4,R
+19131,12753,the legends of king arthur and his knights,3.8699999999999997,FP
+19143,12758,library of the world's best mystery and detective stories,3.38,MTC
+19206,12833,what dreams may come,3.9307142857142865,FP/R
+19254,12876,a young girl's wooing,4.21,R
+19280,12904,light,4.286363636363636,FP/R/YA
+19292,12908,missing,3.822666666666666,MTC/R/YA
+19355,12912,the price of love,3.856666666666667,MTC/R
+19360,12915,the white devil,3.4771428571428564,MTC
+19381,12932,four max carrados detective stories,3.4,MTC
+19493,13058,the teeth of the tiger,3.62,MTC
+19503,13071,helena,3.41,FP/R
+19514,13081,unmanned,3.38,MTC
+19548,13123,the great prince shan,3.62,MTC
+19555,13131,the were-wolf,3.7,FP
+19574,13152,the firm of girdlestone,3.73,MTC
+19591,13172,true stories of crime from the district attorney's office,2.99,MTC
+19606,13194,the rules of the game,3.085,MTC
+19669,13273,out of the ashes,3.9033333333333338,FP/R
+19680,13276,the mission,3.5500000000000003,FP/R/YA
+19763,13372,the gloved hand,3.215,MTC
+19869,13498,the fortieth door,3.27,MTC
+19896,13530,halcyone,3.64,R
+19912,13546,the dark house,3.1133333333333333,MTC
+19930,13567,clementina,3.13,YA
+20042,13723,leonora,3.5700000000000003,MTC/R
+20052,13738,the last shot,3.733333333333333,R/YA
+20100,13801,harvest,4.038333333333333,FP/MTC
+20122,13820,unhappy far-off things,4.12,FP
+20123,13821,tales of wonder,4.125,FP
+20136,13835,the amulet,4.11,FP/MTC/R
+20178,13895,patricia,4.1,R
+20193,13913,the port of missing men,3.34,MTC
+20225,13960,charles rex,3.72,R
+20306,14054,max,4.01,FP/MTC/R/YA
+20350,14098,hieroglyphic tales,3.58,FP
+20351,14099,true irish ghost stories,3.32,FP
+20391,14145,if winter comes,3.85,R
+20402,14167,the red redmaynes,4.03,MTC
+20403,14168,widdershins,4.123333333333333,FP/R
+20459,14240,reviews,4.18,R
+20460,14241,more english fairy tales,3.71,FP
+20463,14244,the romance of tristan and iseult,3.6800000000000006,R
+20478,14253,flames,3.5,R
+20481,14257,the magician,4.04,FP/MTC/YA
+20498,14275,the necromancers,3.53,FP
+20519,14301,atlantida,4.066666666666666,FP
+20531,14317,the sorcery club,3.04,FP
+20536,14323,là-bas,4.06,YA
+20543,14332,cleek: the man of the forty faces,3.74,MTC
+20585,14382,the missing bride,4.11,R
+20604,14410,gawayne and the green knight: a fairy tale,3.78,FP
+20659,14471,the empty house and other ghost stories,3.82,FP
+20683,14489,nightfall,3.6065000000000005,FP/MTC/R/YA
+20737,14506,the white linen nurse,3.2,R
+20751,14522,the canterville ghost,3.89,FP
+20783,14527,children of the mist,3.79,R
+20814,14572,the spirit of christmas,3.67,R
+20839,14598,the goose girl,3.3899999999999997,FP/R
+20849,14605,the devil's garden,3.6825,MTC
+20869,14627,veronica,3.8,FP
+20877,14632,the mystery of mary,3.9,R
+20899,14658,the road,3.666666666666666,FP/R
+21019,14833,"varney the vampire; or, the feast of blood",3.39,FP
+21035,14851,uncle silas: a tale of bartram-haugh,3.73,MTC
+21076,14896,the diamond master,3.44,MTC
+21085,14907,living alone,3.67,FP
+21129,14960,the silent places,3.73,MTC
+21172,15013,the keeper of the door,3.79,R
+21250,15124,the lighthouse,3.766666666666666,MTC/R
+21270,15143,famous modern ghost stories,3.36,FP
+21293,15169,the bobbsey twins in a great city,3.86,MTC
+21301,15177,nocturne,3.583333333333334,FP/MTC/R/YA
+21401,15272,"spenser's the faerie queene, book i",3.74,FP
+21402,15274,the girl from montana,3.97,R
+21436,15323,the green eyes of bâst,3.33,MTC
+21560,15473,love stories,3.82,R
+21606,15527,captivity,3.3766666666666665,FP/R
+21628,15551,stories from le morte d'arthur and the mabinogion,3.96,FP
+21640,15569,the cuckoo clock,3.692,FP/MTC
+21716,15660,little eve edgarton,3.65,R
+21755,15709,the christmas angel,3.6333333333333333,R
+21784,15745,the man-wolf and other tales,3.36,FP
+21822,15797,the seeker,3.7214285714285715,MTC/R
+21829,15798,clover,3.8560000000000003,FP/R/YA
+21844,15817,the melting of molly,4.0,R
+21856,15829,memories,3.596,R
+21867,15837,jerusalem,3.9600000000000004,FP
+21879,15851,love conquers all,4.6,R
+21964,15948,the hollow land,3.29,FP
+21977,15964,the child of the dawn,5.0,FP
+22106,16125,the judge,3.9625,FP/MTC/R
+22148,16168,the master mystery,2.65,MTC
+22220,16259,the surprising adventures of the magical monarch of mo and his people,3.87,FP
+22222,16261,some chinese ghosts,3.4,FP
+22273,16328,beowulf: an anglo-saxon epic poem,3.42,FP
+22285,16339,the passenger from calais,2.84,MTC
+22294,16348,dreamland,3.728148148148148,FP/MTC/YA
+22350,16381,the summons,3.68,MTC
+22366,16389,the enchanted april,3.97,R
+22447,16453,the measure of a man,3.84,FP/R
+22458,16463,in the shadow of death,3.72,MTC
+22488,16502,the witness,4.043962264150944,MTC/R/YA
+22617,16589,the killer,3.939,MTC/R
+22711,16691,fifth avenue,3.59,MTC
+22738,16726,four weird tales,3.39,FP
+22808,16804,an eye for an eye,3.4625,MTC
+22867,16908,once upon a time,3.6757142857142857,FP/R
+22882,16917,art,4.12,MTC
+22885,16921,plague ship,4.02,MTC
+22912,16950,"goblin market, the prince's progress, and other poems",4.07,FP
+22923,16963,the golden bird,4.31,FP
+22953,16998,the betrayal,3.7025,FP/MTC/R/YA
+22999,17040,the survivor,3.953333333333333,FP/MTC/R/YA
+23019,17043,the sheriff's son,3.596666666666667,R
+23024,17048,the man and the moment,3.12,R
+23046,17071,folk-lore and legends: scotland,3.61,FP
+23087,17129,the missing link,3.15,FP
+23096,17138,"home again, home again",4.69,R
+23097,17141,destiny,3.915,FP/MTC/R/YA
+23115,17144,the house of the vampire,3.28,FP
+23129,17157,gulliver's travels into several remote regions of the world,3.56,FP
+23148,17180,the riddle of the frozen flame,3.6199999999999997,MTC
+23167,17197,the black box,4.09,MTC
+23189,17215,rembrandt,3.87,FP/R
+23204,17241,atlantis,3.385,FP/MTC/R
+23258,17308,sunrise,3.9450000000000003,FP/MTC/R/YA
+23301,17346,the report on unidentified flying objects,3.52,FP
+23312,17357,the quickening,3.5116666666666667,FP/MTC
+23414,17469,berry and co.,3.76,MTC
+23456,17545,princess,3.675,MTC/R/YA
+23564,17712,the moon,3.61,FP/R
+23607,17763,the mystery of the hasty arrow,3.3,MTC
+23652,17821,red hair,3.61,R
+23678,17866,murder in the gunroom,3.38,MTC
+23699,17891,evelina's garden,3.6199999999999997,R
+23703,17893,the best ghost stories,3.04,FP
+23770,17999,the chief legatee,3.4,MTC
+23821,18079,autumn,4.135,R
+23837,18105,genesis,3.9189655172413786,FP/MTC/YA
+23886,18137,little fuzzy,4.0,FP
+23955,18224,"someone comes to town, someone leaves town",3.5099999999999993,FP
+23973,18247,the last man,4.037999999999999,FP/MTC/R
+24037,18328,the story of sigurd the volsung and the fall of the niblungs,3.97,FP
+24047,18342,the answer,4.0,R
+24176,18515,police!!!,3.31,MTC
+24180,18522,the wreck,4.003333333333333,R
+24230,18579,taken by the enemy,3.81,FP/R
+24258,18613,the golden scorpion,3.47,MTC
+24313,18657,love's comedy,3.36,R
+24321,18665,molly make-believe,3.8600000000000003,R
+24328,18668,in search of the unknown,3.59,FP/MTC
+24348,18687,daisy,3.662499999999999,R
+24407,18753,the space pioneers,3.52,FP
+24416,18761,the circular study,3.28,MTC
+24425,18768,the sky is falling,3.455454545454545,FP/MTC
+24461,18801,green valley,4.05,R
+24467,18811,the light princess and other fairy stories,4.17,FP
+24471,18814,the mercenaries,3.77,MTC
+24474,18817,ralestone luck,3.71,FP
+24484,18824,fairies and folk of ireland,3.5,FP
+24487,18829,winner take all,3.8979999999999997,MTC/R/YA
+24492,18831,time and time again,3.51,FP
+24505,18846,voodoo planet,3.69,FP
+24573,18902,flood tide,3.705,MTC/R
+24575,18903,the last harvest,3.69,YA
+24591,18927,the uttermost farthing,3.9,MTC
+24655,19007,danger signals,3.69,R
+24673,19029,the gifts of asti,3.57,FP
+24853,19068,household stories by the brothers grimm,3.895,FP
+24857,19069,the silent house,3.42,MTC
+24884,19102,dearest,3.84,FP/YA
+24890,19108,the golden silence,3.54,MTC
+24924,19147,the house in the mist,3.7,MTC
+25009,19224,the alchemist's secret,3.94,MTC
+25034,19256,georgie,3.36,YA
+25108,19338,the keeper,3.7818918918918913,FP/MTC/R/YA
+25173,19369,the triumphs of eugène valmont,3.01,MTC
+25187,19387,the outcasts,2.87,YA
+25246,19459,born again,3.41,FP/R
+25249,19462,the price,3.705555555555555,FP/MTC/R
+25283,19467,little wizard stories of oz,3.77,FP
+25291,19472,branded,3.781739130434783,FP/MTC/R/YA
+25801,19706,brood of the witch-queen,3.36,FP
+25821,19726,the door through space,3.3,FP
+25829,19732,the eternal city,3.27,FP/YA
+25868,19781,sketches,4.05,YA
+26385,19851,more tish,4.06,MTC
+26447,19931,the reckoning,3.7845454545454555,FP/MTC/R/YA
+26477,19942,candide,3.54,YA
+26494,19964,regeneration,3.7199999999999998,MTC/R
+26659,20030,fire and ice,3.795833333333333,FP/MTC/R
+26686,20034,scottish ghost stories,2.8866666666666667,FP/MTC
+26757,20101,under fire,3.896,MTC/R
+26788,20122,the queen's necklace,3.61,FP
+26810,20152,the winning clue,2.75,MTC
+26948,20308,white ashes,4.64,MTC
+26972,20336,the miraculous revenge,3.67,FP
+26990,20357,jerry,3.32,R
+26991,20358,jerry junior,3.32,R
+27000,20367,the coming of the king,3.29,FP
+27040,20420,real ghost stories,3.56,FP/MTC
+27072,20453,the christmas child,2.98,R
+27106,20494,the shrieking pit,3.36,MTC
+27109,20497,bucholz and the detectives,3.69,MTC
+27119,20512,man and maid,3.39,R
+27151,20551,the white invaders,2.94,FP
+27152,20552,roumanian fairy tales,3.42,FP
+27226,20606,the magic city,3.97,FP
+27243,20620,rosemary,3.53,R
+27251,20630,the borough treasurer,3.73,MTC
+27288,20674,the triumphs of eugene valmont,3.01,MTC
+27295,20681,matthew,4.13,R
+28128,20807,better dead,4.165,MTC
+28169,20850,prince prigio,4.0,FP
+28174,20856,ten from infinity,2.96,FP
+28176,20859,wandl the invader,2.89,FP
+28192,20885,the promised land,3.27,MTC
+28214,20912,the daffodil mystery,3.37,MTC
+28221,20916,the arabian nights: their best-known tales,3.72,FP
+28366,21098,the independence of claire,3.67,R
+28415,21159,sky island,3.99,FP
+28424,21164,the enchanted island of yew,3.75,FP
+28503,21219,a voice in the wilderness,4.01,R
+28522,21238,the castaways,4.22,FP/YA
+28550,21264,the four-pools mystery,3.2,MTC
+28613,21335,the moving finger,3.84,MTC
+28637,21345,a wounded name,3.37,FP/YA
+28767,21481,true blue,3.759473684210526,MTC/R/YA
+28814,21510,legacy,3.7325490196078417,FP/MTC/R/YA
+28991,21530,the angel of terror,3.486666666666667,MTC
+29036,21580,the pirate,3.6300000000000003,R
+29065,21588,the reluctant dragon,3.921818181818182,FP
+29128,21617,that affair next door,3.67,MTC
+29145,21633,the man of the desert,4.02,R
+29157,21644,every man for himself,3.48,R
+29209,21703,silver lake,3.6900000000000004,FP/MTC
+29253,21740,the iron horse,3.88,MTC
+29257,21744,the lifeboat,3.34,MTC
+29305,21790,the dance of death,4.16,MTC
+29310,21796,the story of atlantis and the lost lemuria,3.33,FP
+29328,21821,the mark of cain,3.82,YA
+29331,21824,the old stone house and other stories,3.52,MTC
+29357,21854,the woman in black,3.715,MTC/R
+29369,21865,king arthur and his knights,3.9466666666666668,FP
+29373,21867,afterwards,3.79,MTC
+29389,21876,mary louise and the liberty girls,2.89,MTC
+29416,21904,the millionaire baby,3.26,MTC
+29423,21914,the woggle-bug book,2.86,FP
+29483,21988,breaking point,3.732,FP/MTC/R/YA
+29523,22000,kept in the dark,3.4250000000000003,MTC/R
+29528,22002,a simple story,3.5675,MTC/R
+29533,22004,the genius,3.59,MTC
+29549,22030,memoirs,3.5,MTC
+29575,22061,the carpenter's daughter,4.48,R
+29587,22076,the second chance,3.7649999999999997,R
+29642,22140,the wrong woman,3.8024999999999998,MTC/R
+29657,22152,possessed,3.558888888888889,FP/MTC/R/YA
+29668,22155,the expressman and the detective,3.47,MTC
+29727,22218,the street that wasn't there,3.66,FP
+29735,22225,mary louise in the country,3.49,MTC
+29749,22239,security,3.4518181818181817,MTC/R
+29794,22278,a master of mysteries,3.45,MTC
+29807,22291,odd,3.06,R
+29855,22342,supermind,3.4,FP
+29861,22346,exile,3.865294117647059,FP/MTC/R/YA
+29880,22349,the camp of the dog,3.29,FP
+29973,22454,heart of the world,3.48,FP
+29982,22462,slingshot,3.835,MTC
+29984,22463,chivalry,3.6950000000000003,FP/R
+29991,22472,the book of the damned,3.76,FP
+30023,22524,the hunters,3.9520000000000004,FP/MTC
+30054,22549,space prison,3.87,FP
+30094,22593,the shadow world,3.8,FP
+30118,22623,divinity,3.425,FP/R
+30143,22661,clarimonde,3.8,FP/R
+30147,22662,the mummy's foot,3.33,FP
+30176,22693,a book of myths,3.79,FP
+30230,22756,the enchanted island,3.59,R
+30249,22781,32 caliber,3.09,MTC
+30283,22820,the crooked house,3.14,MTC
+30338,22875,circus,3.5099999999999993,MTC
+30383,22928,sacrifice,3.8866,FP/MTC/R/YA
+30447,22943,the nebuly coat,3.96,MTC
+30731,22980,the golden dream,3.55,YA
+30899,22997,second sight,3.5075000000000003,MTC/R/YA
+30961,23059,my friend the murderer,3.03,MTC
+30965,23063,the lost child,3.6466666666666665,FP/MTC
+30978,23075,ozma of oz,3.9700000000000006,FP
+30997,23077,jane eyre,4.013333333333333,R
+31061,23120,the king's daughters,3.63,FP
+31065,23124,the lady of the basement flat,3.87,R
+31073,23132,marcia schuyler,4.13,R
+31095,23161,"sodom and gomorrah, texas",3.71,FP
+31139,23210,missing link,3.48,MTC
+31147,23218,the red room,3.7271428571428555,MTC
+31191,23262,chasing the sun,3.5075,MTC/R
+31290,23322,the three bears,2.93,R
+31296,23328,esmeralda,4.1499999999999995,FP/R/YA
+31345,23380,fighting the flames,4.54,R
+31370,23408,far from home,3.8633333333333333,R/YA
+31387,23426,the last place on earth,3.12,MTC/YA
+31409,23448,heart of gold,3.8428571428571425,FP/MTC/R
+31429,23455,plain jane,3.54625,MTC/R
+31441,23460,abroad,3.3699999999999997,MTC
+31455,23474,the bishop's secret,3.53,MTC
+31462,23481,the perfect gentleman,3.8800000000000003,R
+31514,23535,the invaders,2.65,R
+31561,23592,breakaway,3.534,MTC/R/YA
+31576,23599,the big fix,3.34,MTC
+31585,23606,the man next door,3.354,R/YA
+31609,23634,italian popular tales,3.55,FP
+31633,23659,21,4.26,R
+31635,23661,the book of dragons,3.8911111111111114,FP
+31651,23669,summit,3.67,YA
+31869,23717,jabberwocky,3.84,FP
+31888,23724,the awakening,3.886818181818182,FP/MTC/R/YA
+31912,23727,the lost girl,3.8957142857142855,MTC/YA
+31928,23737,the cat in grandfather's house,3.89,FP
+31929,23738,the thing from the lake,3.59,MTC
+31967,23778,the governess,4.07,R
+31972,23783,eliza,4.54,R
+31977,23789,cruel as the grave,3.42,MTC
+32019,23868,vanishing point,3.4124999999999996,MTC
+32027,23874,no man's land,3.697777777777778,FP/MTC/YA
+32073,23929,revolution,4.13,MTC/YA
+32076,23931,instinct,3.8436363636363637,FP/MTC/R/YA
+32099,23952,valerie,3.93,R
+32111,23967,if,3.6199999999999997,FP/R
+32176,24054,dead giveaway,3.815714285714286,FP/MTC/R
+32187,24064,damned if you don't,4.09,MTC
+32205,24089,the five jars,3.55,FP
+32249,24152,the guardians,3.8507142857142864,FP/MTC/R
+32272,24166,the destroyers,3.45,MTC
+32287,24192,the first one,3.31,R
+32290,24196,victory,3.44,R
+32296,24201,the eye of osiris,3.76,MTC
+32312,24221,the untouchable,3.82,MTC
+32322,24247,gun for hire,5.0,R
+32341,24275,letter of the law,3.86,MTC
+32388,24336,little people,3.44,FP
+32402,24353,wired love: a romance of dots and dashes,3.88,R
+32417,24370,mercenary,3.83,R
+32421,24375,wizard,3.3259999999999996,FP/R
+32437,24392,cat and mouse,3.96,MTC
+32440,24394,gossamer,3.9300000000000006,FP
+32451,24397,hex,3.777222222222221,FP/MTC/YA
+32520,24439,pirates,3.675,R
+32532,24451,the blue wall,3.29,MTC
+32615,24558,watch the sky,3.45,YA
+32624,24566,faithfully yours,3.86,R
+32632,24578,mary louise solves a mystery,3.75,MTC
+32778,24742,"mary, mary",3.7673333333333336,MTC
+32795,24749,adaptation,3.63,YA
+32814,24767,jack o' judgment,3.41,MTC
+32823,24779,millennium,3.0,R
+32828,24785,nero,3.28,R
+32934,24920,the book of all-power,3.42,MTC
+32941,24929,the green rust,3.47,MTC
+32946,24933,the man who knew,3.22,MTC
+32970,24955,man made,3.74,R
+32977,24966,survival tactics,4.64,R
+32982,24973,the sun king,3.86,R
+32986,24977,the perfectionists,3.85,MTC/YA
+33033,25016,the house of souls,3.7,FP
+33088,25076,between the lines,3.6060000000000003,FP/MTC/R/YA
+33289,25388,the herapath property,3.48,MTC
+33353,25451,the sleeping beauty,3.7979999999999996,FP/R
+33441,25542,black oxen,3.72,FP
+33446,25547,the sundering flood,3.98,FP
+33461,25567,impact,3.7860000000000005,MTC/R
+33481,25581,rinkitink in oz,3.85,FP
+33491,25589,he,3.23,FP
+33529,25634,christmas roses,4.07,R
+33577,25695,the diamond coterie,4.17,MTC
+33597,25724,the other side of the door,3.87,MTC
+33638,25770,the dragon's secret,3.375,FP/MTC
+33681,25820,the silver butterfly,4.47,FP/R
+33693,25829,the dark tower,4.27,FP
+33720,25866,the search,3.9681481481481486,MTC/R
+33765,25887,lola,3.67,MTC
+33793,25913,tales of folk and fairies,3.55,FP
+33884,26018,granny's wonderful chair,3.95,FP
+33982,26125,hoodie,3.7566666666666664,R/YA
+34032,26165,lady luck,3.93125,FP/MTC/R
+34047,26176,the secret house,3.2299999999999995,MTC
+34064,26191,citadel,4.09,MTC
+34079,26206,pandemic,3.766666666666667,MTC/YA
+34121,26227,the book of jonah,4.0,YA
+34159,26254,the heart of the rose,3.465,R
+34286,26283,the huntress,3.6688888888888886,FP/MTC/R
+34626,26306,simon,4.14,MTC/YA
+34636,26316,virginia,3.65,MTC/R/YA
+34644,26320,the merry-go-round,3.35,R
+34650,26324,ravensdene court,3.36,MTC
+34738,26447,the strange case of mortimer fenley,3.6,MTC
+34756,26464,gawayne and the green knight,3.78,FP
+34821,26519,to love,3.45,R
+34831,26532,over the line,3.603333333333333,MTC/R
+34834,26533,rainbow hill,3.95,R
+34886,26588,ophelia,3.8166666666666664,FP/MTC
+34930,26629,werwolves,3.72,FP
+34935,26635,the rose-garden husband,3.92,R
+34953,26654,peter and wendy,4.1000000000000005,FP
+35051,26779,the ghost,3.813478260869565,FP/MTC/R/YA
+35131,26874,rock of ages,3.57,MTC
+35154,26905,northern lights,3.9552631578947364,FP/R
+35192,26936,the gallery,3.48,R
+35203,26950,humorous ghost stories,3.27,FP
+35216,26966,a place in the sun,4.16,R
+35299,27063,the hero,3.798571428571429,FP/MTC/R/YA
+35319,27079,jonah and co.,3.87,MTC
+35389,27190,pussy and doggy tales,3.84,FP
+35398,27200,fairy tales of hans christian andersen,4.27,FP
+35476,27321,fairy book,3.82,FP
+35478,27323,bird of paradise,3.915,MTC/R
+35484,27336,three women,3.99,R
+35580,27471,the wall between,3.8,MTC
+35595,27491,unthinkable,3.485,FP/MTC/YA
+35631,27525,bones in london,3.32,MTC
+35644,27549,the seven secrets,3.52,MTC
+35647,27550,the mother,4.245,MTC
+35698,27615,christmas light,3.79,R
+35707,27631,dead world,3.96,FP/R
+35716,27645,the beginning,4.068888888888889,FP/MTC/R
+35806,27756,revenge,3.8617073170731704,FP/MTC/R/YA
+35856,27771,once on a time,3.95,FP
+35875,27794,fantômas,3.69,MTC
+35901,27824,juggernaut,3.8699999999999997,MTC/R
+35909,27826,the olive fairy book,4.17,FP
+35925,27856,bandit love,3.47,MTC
+35956,27894,the pearl of lima: a story of true love,3.25,R
+35960,27903,the magic world,3.77,FP
+35978,27925,the art of disappearing,3.6199999999999997,FP/YA
+36007,27965,the chestermarke instinct,3.72,MTC
+36025,27990,theo: a sprightly love story,2.91,R
+36039,28008,under the southern cross,3.72,R
+36050,28022,el diablo,4.21,R
+36098,28062,the man who saw the future,3.17,FP
+36099,28063,the next logical step,3.12,R
+36104,28069,alice in blunderland: an iridescent dream,3.6,FP
+36116,28084,"malcolm sage, detective",3.14,MTC
+36120,28089,tatterdemalion,4.25,FP
+36122,28091,the double four,3.83,MTC
+36139,28111,moment of truth,3.8175,MTC
+36148,28119,"my father, the cat",3.29,FP
+36180,28164,the big bow mystery,3.28,MTC
+36219,28215,empire,4.098000000000001,FP/R
+36270,28276,the end of the rainbow,4.01,R
+36292,28301,the beloved woman,3.45,R
+36296,28305,a likely story,4.005999999999999,FP/MTC/R
+36334,28337,hushed up! a mystery of london,2.92,MTC
+36414,28440,the dark star,3.36,MTC
+36439,28465,the limit,3.76,YA
+36492,28524,nobody,3.536153846153846,FP/MTC/YA
+36538,28565,good luck,3.72,R
+36561,28593,when dreams come true,3.818,R/YA
+36667,28713,beside still waters,4.37,MTC
+36680,28731,the monkey's paw,3.79,FP
+36823,28755,the hollow needle: further adventures of arsène lupin,3.97,MTC
+36837,28770,the story of tim,3.58,FP/R
+36869,28807,the story of my life,3.05,YA
+36883,28820,counsel for the defense,3.33,MTC
+36902,28840,the island of dr. moreau,3.72,FP
+36952,28849,smugglers' reef: a rick brant science-adventure story,4.0,MTC
+36996,28903,all that matters,3.59,R/YA
+37083,28924,collector's item,3.6,FP/R
+37227,28983,how girls can help their country,3.69,YA
+37256,29021,the fairy tales of charles perrault,3.81,FP
+37285,29059,the world beyond,2.32,FP
+37319,29106,a bride of the plains,3.1,R
+37340,29132,the gun,3.3375000000000004,MTC
+37352,29142,keep out,4.08,R
+37371,29162,the traitors,3.75,FP
+37380,29173,the white lie,3.4725,MTC
+37406,29202,the hammer of thor,4.37,FP/YA
+37411,29206,happy ending,3.6999999999999997,R
+37472,29272,no hiding place,3.94,MTC
+37503,29308,small world,3.4,MTC
+37529,29331,the crevice,3.37,MTC
+37560,29366,the prisoner,3.9800000000000004,FP/MTC/R
+37577,29384,disowned,4.35,FP
+37603,29410,the end of time,4.13,FP
+37643,29455,invasion,3.8413636363636354,FP/MTC/R/YA
+37690,29487,forever,3.846964285714286,FP/MTC/R/YA
+37781,29535,the hands,3.85,MTC
+37784,29542,the valor of cappen varra,3.51,FP
+37809,29570,rope,3.86,MTC
+37833,29599,homesick,3.49,FP
+37867,29632,competition,3.3,R
+37891,29662,the moon is green,3.22,FP
+37898,29670,against odds: a detective story,3.55,MTC
+37915,29675,less than human,3.85,FP
+37916,29676,identity,3.6585714285714284,MTC/YA
+37925,29680,decision,3.83,FP
+37978,29743,the missionary,4.05,MTC/R
+38025,29798,japan,3.45,FP
+38081,29876,death wish,3.9171428571428573,FP/MTC/R
+38098,29889,life sentence,4.2,FP/MTC
+38101,29891,the rector,4.0,MTC
+38107,29897,runaway,3.8332142857142855,FP/MTC/R/YA
+38141,29908,the adventurer,3.55,R
+38177,29962,celebrity,4.0175,MTC/R
+38182,29964,clarissa,3.5499999999999994,R
+38213,30006,cloudy jewel,4.06,R
+38232,30029,lost in translation,3.645,FP/R
+38258,30063,double take,3.608666666666667,FP/MTC/R/YA
+38293,30095,at the crossroads,3.94,YA
+38298,30101,whispers,3.9209375,FP/MTC/R
+38334,30108,the quality of mercy,3.775,MTC/YA
+38356,30129,old french fairy tales,3.9500000000000006,FP
+38369,30140,gone fishing,4.016666666666667,MTC
+38373,30142,little brother,3.903125,MTC/YA
+38465,30234,dead ringer,3.8906666666666667,MTC/R/YA
+38513,30254,the romance of lust: a classic victorian erotic novel,3.22,R
+38514,30255,the skull,4.2,MTC
+38540,30286,the phantom lover,3.7849999999999997,R
+38564,30308,hanging by a thread,3.317142857142858,FP/MTC/YA
+38585,30324,the pathless trail,3.57,FP
+38593,30333,daddy's girl,3.7600000000000002,FP/MTC/R
+38617,30338,freedom,4.006153846153845,FP/MTC/R
+38636,30348,the last supper,3.58,MTC
+38650,30366,zoe,4.11,R
+38655,30371,service with a smile,3.435,R
+38715,30438,the eyes have it,3.1199999999999997,FP
+38731,30454,blind spot,3.6647619047619044,MTC/R/YA
+38765,30475,with a vengeance,3.98,MTC/R
+38771,30476,zero hour,3.7649999999999997,MTC/R
+38795,30500,the passenger,3.49,MTC
+38865,30574,shadow mountain,3.85,MTC/R
+38924,30647,mystery at geneva: an improbable tale of singular happenings,2.97,MTC
+38926,30649,last resort,3.7133333333333334,MTC/R
+38964,30689,the brass bottle,3.54,FP
+38972,30698,aces up,3.41,R/YA
+38996,30724,absolution,3.731666666666667,FP/MTC/R
+39031,30746,the last straw,3.31,R
+39040,30759,exit betty,3.97,R
+39049,30770,the right time,4.13,R
+39105,30826,gold,3.8633333333333333,FP/YA
+39116,30836,seven keys to baldpate,3.17,MTC
+39134,30853,mrs. raffles: being the adventures of an amateur crackswoman,3.17,MTC
+39151,30874,the land of look behind,4.07,MTC
+39160,30885,heart,3.5518181818181818,MTC/R
+39194,30925,the wilderness trail,2.19,R
+39212,30953,the boy scout and other stories for boys,3.57,YA
+39219,30960,the people of the crater,3.17,FP
+39234,30973,east of the sun and west of the moon: old tales from the north,4.18,FP
+39237,30974,jimbo: a fantasy,3.63,FP
+39249,30989,mystery ranch,3.28,MTC
+39326,31094,bear trap,3.64,R
+39418,31207,where the world is quiet,3.26,FP
+39428,31215,a world apart,3.981666666666667,FP/R/YA
+39444,31228,the house by the lock,3.39,MTC
+39451,31236,martyr,3.91,FP/YA
+39527,31324,the angel of the revolution: a tale of the coming terror,3.2,FP
+39553,31354,death,3.4400000000000004,FP/R/YA
+39643,31469,the shunned house,3.5739999999999994,FP
+39649,31471,the girl in the mirror,3.941666666666667,FP/MTC/YA
+39712,31542,pierre and luce,3.62,R
+39743,31583,the venus trap,3.69,MTC
+39748,31587,pursuit,3.8231999999999995,MTC/R
+39800,31619,the planet savers,3.6633333333333336,FP
+39829,31661,exile from space,3.55,FP
+39833,31665,skin game,3.9419999999999993,FP/R
+39852,31681,hand and ring,3.61,MTC
+39874,31708,the pond,4.56,MTC
+39878,31712,the garden of dreams,3.11,R
+39954,31798,games,3.6620000000000004,R/YA
+39969,31815,student body,3.14,MTC
+40009,31868,red riding hood,3.5200000000000005,FP/YA
+40068,31913,undertones,4.34,R
+40107,31961,joy ride,3.8266666666666667,R
+40120,31970,feline red,3.8,FP
+40153,32011,special delivery,3.628571428571429,FP/MTC/R
+40198,32040,diplomatic immunity,3.42,R/YA
+40202,32041,one man's poison,3.83,MTC
+40216,32055,the hand,3.85,MTC
+40237,32078,love story,3.5248387096774194,FP/R/YA
+40276,32087,the executioner,3.3933333333333326,MTC/R/YA
+40286,32092,the technique of fiction writing,3.38,R
+40297,32104,turning point,4.035,MTC/R/YA
+40323,32126,freudian slip,3.86,FP/R
+40357,32160,chain of command,3.5300000000000002,MTC/R
+40376,32181,do unto others,3.54,MTC
+40403,32212,clean break,4.17,MTC/R
+40427,32237,assassin,3.7566666666666664,FP/MTC
+40438,32243,confidence game,2.69,FP
+40456,32266,sugar plum,3.49,FP/YA
+40472,32281,first man,3.37,R
+40498,32317,the world with a thousand moons,3.71,FP
+40502,32321,the book,3.9724999999999997,FP/MTC
+40570,32395,no strings attached,3.4088888888888893,R
+40622,32439,"the doctor, his wife, and the clock",3.36,MTC
+40630,32448,the statue,4.32,R
+40715,32541,one way,3.82,YA
+40753,32580,the golgotha dancers,3.73,FP
+40757,32584,the secret of kralitz,3.19,FP
+40759,32587,the ambassador,3.3666666666666667,FP/MTC
+40768,32594,stalemate,4.095,MTC/R
+40773,32596,the revolt of the angels,4.01,FP
+40797,32620,the three mulla-mulgars,3.82,FP
+40809,32633,time enough at last,4.06,FP
+40812,32636,the salesman,3.9,MTC
+40816,32638,in the dark,3.7391428571428573,FP/MTC/R
+40870,32664,black amazon of mars,3.59,FP
+40901,32697,the sword,3.665,FP/MTC
+40914,32709,shock treatment,3.7000000000000006,MTC
+40925,32718,the trap,3.6451428571428566,FP/MTC/R/YA
+40960,32719,mr. president,4.07,MTC/R
+40967,32724,feet of clay,3.956666666666667,R
+40976,32732,jacob's ladder,3.5400000000000005,FP
+40980,32734,fly by night,3.770000000000001,FP
+40999,32744,the valley,3.784166666666667,FP/MTC/R/YA
+41025,32759,red nails,4.04,FP
+41043,32775,the ties that bind,3.700454545454545,FP/MTC/R
+41094,32819,elegy,3.6825,FP/YA
+41100,32822,daughter of the night,4.1,FP/R
+41106,32828,backlash,4.002,MTC/R/YA
+41120,32833,a woman's place,2.895,R
+41138,32853,in the cards,4.076666666666666,FP/R
+41151,32859,perchance to dream,3.7830000000000004,FP/MTC/R/YA
+41166,32864,bedside manner,3.65,R
+41169,32867,mopsa the fairy,3.65,FP
+41182,32885,circle of flight,3.82,YA
+41200,32903,the victor,4.12,FP
+41302,33012,carnival,3.62,FP
+41308,33019,the green god,3.48,MTC
+41326,33039,the orphan,3.705,FP/MTC
+41351,33066,the garden of eden,3.6500000000000004,FP/MTC/YA
+41381,33101,the shadow,3.6225,FP/MTC/R
+41557,33300,mary,4.17,FP
+41562,33305,lost man's lane: a second episode in the life of amelia butterworth,3.68,MTC
+41597,33353,"patricia brent, spinster",3.72,R
+41723,33500,ayala's angel,3.92,R
+41737,33511,tales of passed times,3.54,FP
+41742,33516,abandoned,3.995714285714286,MTC/R/YA
+41794,33569,kastle krags: a story of mystery,3.6,MTC
+41804,33579,last words,4.4350000000000005,MTC/R
+41821,33602,the firebrand,4.05,FP
+41879,33660,the year when stardust fell,3.67,FP
+41911,33695,x y z: a detective story,3.14,MTC
+41917,33702,the story of sir launcelot and his companions,3.91,FP
+42080,33913,the wonderful visit,3.81,FP
+42087,33919,suzy,2.5,MTC
+42161,34001,challenge,3.9433333333333334,MTC/R
+42179,34020,the window at the white cat,3.5200000000000005,MTC
+42267,34129,the trail of conflict,3.89,R
+42371,34240,nevermore,3.6869230769230774,FP/MTC/R/YA
+42410,34277,a mysterious disappearance,3.44,MTC
+42441,34318,life blood,3.4599999999999995,FP/MTC
+42447,34319,project cyclops,3.58,MTC
+42450,34320,project daedalus,3.46,MTC
+42451,34321,syndrome,3.382,MTC
+42457,34323,the samurai strategy,3.46,MTC
+42539,34403,the clock strikes thirteen,3.61,MTC
+42560,34426,the enchanted barn,4.26,R
+42574,34441,the cry at midnight,3.67,MTC
+42584,34453,more celtic fairy tales,4.03,FP
+42659,34538,the hole in the wall,3.75,MTC
+42673,34552,danger at the drawbridge,3.72,MTC
+42719,34609,king of the castle,3.19,R
+42743,34653,the three eyes,3.17,MTC
+42746,34656,evolution,3.8899999999999992,FP/YA
+42781,34689,the wishing well,3.87,MTC
+42809,34732,max carrados,3.39,MTC
+42825,34757,"mashi, and other stories",3.88,FP
+42826,34758,813,4.04,MTC
+42912,34861,the pursuit,4.066666666666667,MTC/R
+42975,34931,the woman of mystery,3.75,MTC
+42979,34935,consequences,3.71,MTC/R
+43091,35077,girl alone,3.4766666666666666,R
+43098,35082,saboteurs on the river,3.68,MTC
+43110,35096,no surrender,4.015000000000001,R
+43205,35211,war,3.8040000000000007,FP/MTC/R/YA
+43245,35247,that affair at elizabeth,4.0,MTC
+43252,35254,in the onyx lobby,2.96,MTC
+43334,35361,the wicked marquis,3.75,R
+43393,35424,the amethyst box,3.56,MTC
+43466,35503,the girl at central,3.5,MTC
+43559,35607,the spell,3.1,FP
+43615,35671,the messenger,3.7630000000000003,FP/MTC/R/YA
+43714,35759,security risk,3.54,R
+43764,35819,lonesome town,3.81,R
+43809,35862,celtic folk and fairy tales,3.9,FP
+43839,35904,the five arrows,3.12,MTC
+43850,35920,the sea lady,3.38,FP
+43867,35942,the siege of the seven suitors,3.33,R
+44062,36155,the invasion,3.86,MTC
+44148,36258,the beautiful people,3.766666666666666,FP/MTC/R
+44168,36281,the slayer of souls,3.42,FP
+44181,36295,the pastor's wife,3.658,MTC/R
+44214,36335,the secret of lonesome cove,3.52,MTC
+44225,36346,the mandarin's fan,3.44,MTC
+44232,36355,the salamander,3.56,MTC
+44312,36462,king arthur and the knights of the round table,3.915,FP/YA
+44372,36531,nobody's child,3.58,MTC
+44379,36538,playing with fire,3.7307894736842107,FP/MTC/R/YA
+44457,36583,hania,3.65,R
+44532,36659,magic,3.860000000000001,FP/MTC/R/YA
+44593,36710,the black opal,3.78,R
+44644,36758,cynthia wakeham's money,3.82,MTC
+44769,36914,a son of the sahara,3.53,R
+44818,36975,the lost heir,3.72,FP
+44822,36979,finger prints,3.7350000000000003,R
+44852,37017,the comforts of home,4.21,R
+44934,37126,salome,4.0,FP
+45045,37257,the claw,3.223333333333333,MTC/YA
+45051,37261,the bigamist,3.46,MTC
+45116,37338,the crime doctor,2.56,MTC
+45182,37414,the world turned upside down,3.66,FP
+45196,37429,polly and her friends abroad,2.4,YA
+45227,37463,the builders,3.85,FP
+45232,37464,bluebeard,3.5879999999999996,FP/MTC/R
+45246,37477,taking chances,4.033333333333333,R
+45265,37488,asgard stories: tales from norse mythology,3.8,FP
+45317,37549,the beauty,3.8499999999999996,FP/R
+45325,37554,the bobbsey twins at cedar camp,3.93,MTC
+45327,37557,open water,3.69,R
+45441,37698,dawn of the morning,3.99,R
+45455,37710,mavis of green hill,3.61,R
+45584,37877,goody two shoes,3.29,R
+45643,37954,maid of the mist,3.48,MTC
+45664,37976,dot and tot of merryland,3.67,FP
+45726,38052,reynard the fox,4.24,FP
+45731,38061,white fire,3.9999999999999987,MTC/R
+45872,38208,the animal story book,3.64,FP
+45924,38286,the protector,3.8857692307692315,FP/MTC/R
+45963,38302,the lonely ones,4.06,FP/YA
+46087,38448,modern magic,3.58,FP
+46096,38460,checkmate,3.9480000000000004,MTC/R/YA
+46130,38489,gargoyles,3.69,MTC
+46265,38663,the affair at the semiramis hotel,3.2,MTC
+46266,38664,the four corners of the world,3.35,MTC
+46282,38685,the truants,3.64,FP/MTC
+46368,38796,second string,3.97,R
+46405,38835,black-eyed susan,3.78,MTC
+46415,38847,princess belle-etoile,3.55,FP
+46521,38981,the chase of the golden plate,3.49,MTC
+46655,39145,the devourers,3.7400000000000007,FP
+46706,39210,the ice queen,3.82,MTC
+46712,39214,when love calls,4.03,R
+46726,39229,the mardi gras mystery,3.7,MTC
+46842,39378,mortal coils,4.06,FP
+47090,39698,the impostor,3.67,FP/R
+47224,39858,trilby,3.81,R
+47257,39896,the girl next door,3.587567567567568,MTC/R/YA
+47297,39900,the slipper point mystery,3.85,MTC
+47415,40038,the lone ranger rides,3.77,MTC
+47422,40045,voices in the night,3.93,R
+47450,40078,my life,3.7,R
+47472,40108,tales of secret egypt,3.69,FP/MTC
+47682,40359,the fairy ring,3.62,FP/R
+47775,40464,the mystery of lincoln's inn,3.4500000000000006,MTC
+47858,40562,snowflakes,3.23,R
+47866,40571,the angel,4.43,MTC/R
+48020,40745,short stories,3.59,R/YA
+48073,40813,smoke,3.6154545454545466,FP/MTC/YA
+48109,40833,the temptress,4.5,R
+48150,40878,turner,3.93,MTC
+48154,40879,the affair at the inn,3.45,R
+48167,40893,the career of katherine bush,3.14,R
+48208,40939,under cover,3.4466666666666668,MTC/R
+48259,40992,the martian,4.39,FP
+48306,40999,stolen souls,3.86,MTC
+48439,41151,the mystery of the hidden room,3.7,MTC
+48456,41170,great ghost stories,3.32,FP
+48603,41346,bellini,3.65,R
+48611,41354,the incredible honeymoon,3.87,R
+48659,41414,the girl from the marsh croft,3.68,R
+48696,41459,the broken thread,3.86,FP
+48752,41525,the house opposite: a mystery,3.12,MTC
+48758,41532,swift,3.66,FP/MTC
+48799,41580,haunted london,3.2,FP
+48832,41619,the haunting of low fennel,3.6,MTC
+49048,41849,the human race,3.94,MTC
+49066,41867,the cloud,3.27,MTC
+49160,41981,the jewels of aptor,3.29,FP
+49295,42133,"bobs, a girl detective",3.57,MTC
+49342,42183,queen of the black coast,3.95,FP
+49347,42188,shadows in the moonlight,3.58,FP
+49369,42196,shadows in zamboula,3.68,FP
+49371,42199,winter,3.6471428571428572,FP/R/YA
+49393,42209,the devil in iron,3.51,FP
+49407,42227,a witch shall be born,3.85,FP
+49417,42236,jewels of gwahlur,3.83,FP
+49422,42243,the hour of the dragon,4.11,FP
+49433,42254,beyond the black river,4.04,FP
+49438,42259,the people of the black circle,3.69,FP
+49582,42455,the mystery of the sea,3.54,MTC
+49639,42533,narcissus,3.89,FP
+49687,42589,homestead,3.733333333333333,R
+49727,42641,friends,3.546666666666667,R
+49743,42664,gods of the north,3.49,FP
+50076,42703,overlooked,3.71,R
+50262,42914,gladiator,3.7199999999999998,FP/R
+50297,42954,brittany,3.64,YA
+50364,43041,double or nothing,3.738888888888889,R/YA
+50399,43069,the hundredth chance,3.65,R
+50437,43110,tell me a story,3.54,R
+50454,43128,jasper,4.63,R
+50491,43169,philippa,3.93,R
+50698,43450,the settler,4.05,R
+50963,43773,shifting sands,3.674285714285714,FP/MTC/R
+51012,43835,lumen,3.6628571428571424,FP/MTC/YA
+51038,43864,running fox,4.26,R
+51079,43916,nothing but the truth,3.526923076923077,MTC/R/YA
+51187,44033,raphael,3.4299999999999997,R
+51253,44117,the duel,3.58,R
+51283,44159,penelope,3.8860000000000006,FP/R
+51543,44500,the criminal,3.64,MTC
+51641,44625,true ghost stories,3.56,FP
+51679,44670,dorothy dixon and the double cousin,3.78,MTC/YA
+51836,44878,a man's world,4.4,R
+51947,45021,jack the giant killer,4.14,FP
+52319,45478,the good girl,3.6978125,MTC/R/YA
+52358,45489,stories of old greece and rome,3.98,FP
+52394,45528,the best man,3.655294117647059,R
+52434,45557,green eyes,3.7633333333333336,FP/R/YA
+52445,45564,patience,3.97,R
+52516,45658,the mystery of the downs,3.57,MTC
+52579,45742,up and down,4.49,R
+52589,45752,london,3.72,FP
+52633,45802,knock three times!,3.69,FP
+52928,45858,lucian's true history,3.85,FP
+52964,45912,the vanishing of betty varian,3.0,MTC
+53006,45964,day and night stories,3.46,FP
+53036,46008,the room with the tassels,3.6,MTC
+53084,46064,the deep lake mystery,3.56,MTC
+53153,46153,the notting hill mystery,3.311666666666667,MTC
+53179,46185,the devil,4.41,FP
+53184,46190,stories of robin hood,3.5,YA
+53314,46363,her dark inheritance,3.2,R
+53497,46579,my experiences as an executioner,3.61,MTC
+53498,46581,the mystery of choice,3.71,FP
+53716,46877,glass,4.076666666666667,R/YA
+53786,46978,dig here!,4.17,MTC
+53909,47166,john dough and the cherub,3.73,FP
+53975,47246,a deal with the devil,3.45,MTC
+54084,47394,sam,3.8240000000000003,FP/MTC/R
+54116,47434,infatuation,3.0300000000000002,R
+54181,47525,aunt crete's emancipation,4.31,R
+54249,47613,the mystery hunters at the haunted lodge,3.89,MTC
+54331,47721,southern hearts,3.74,R
+54353,47750,wanderlust,3.7133333333333334,FP/R/YA
+54565,48009,under the law,3.14,R
+54609,48068,cursed,3.9340476190476195,FP/MTC/R/YA
+54658,48084,the white cat,3.38,FP
+54844,48337,her lord and master,2.97,R
+54933,48461,husks,4.08,FP
+55047,48620,the third circle,3.94,R
+55188,48818,marianela,3.5399999999999996,R
+55254,48891,front lines,3.7,FP
+55317,48989,tinman,2.85,R
+55356,49035,the changeling,3.8950000000000005,FP/R/YA
+55411,49098,larkspur,3.43,FP
+55464,49170,summer days,3.29,R
+55508,49222,"john silence, physician extraordinary",4.04,FP/MTC
+55574,49301,the grey man,3.61,MTC
+55793,49594,the dark,3.956,FP/MTC/YA
+55977,49809,junior,3.56,MTC
+56069,49931,a bullet for cinderella,3.91,MTC
+56193,50090,the red lady,3.5,MTC
+56225,50133,the dunwich horror,3.8383333333333334,FP
+56301,50209,the mystery of the sycamore,3.87,MTC
+56317,50235,rousseau and romanticism,4.35,R
+56403,50361,wet magic,3.77,FP
+56414,50373,cricket,3.876666666666666,R
+56513,50497,back to life,3.5520000000000005,FP/R
+56518,50498,the raft,3.854999999999999,MTC/YA
+56524,50499,the vanishing point,3.59,MTC
+56555,50534,the three impostors,4.05,FP
+56583,50566,falcons of narabedla,3.115,FP
+56648,50658,the feather,3.18,R
+56718,50766,the snowball effect,3.563333333333334,YA
+56726,50774,contagion,4.5,YA
+56808,50848,soldier boy,4.04,R
+56831,50876,earthbound,3.2400000000000007,FP
+56870,50924,sweet tooth,3.763333333333333,FP/R
+56924,50988,bodyguard,3.747272727272728,MTC/R
+56951,51009,picture bride,3.46,R
+57007,51050,man's best friend,3.49,R
+57036,51081,the amateurs,3.7079999999999997,MTC/YA
+57087,51137,cause of death,3.8880000000000003,MTC
+57175,51247,dead end,3.8533333333333335,FP/MTC/R/YA
+57196,51255,chain reaction,3.7377777777777776,FP/MTC/R/YA
+57220,51274,ambition,3.87,YA
+57222,51275,the sleeping beauty and other fairy tales from the old french,4.02,FP
+57230,51286,pen pal,4.12,FP
+57270,51337,the man outside,3.46,R
+57287,51361,birds of a feather,3.966666666666667,FP/MTC
+57290,51362,lex,3.1,YA
+57291,51363,double standard,3.29,R
+57303,51383,cawnpore,4.14,R
+57307,51388,redemption,3.875230769230769,FP/MTC/R/YA
+57377,51396,not a creature was stirring,3.82,MTC
+57383,51407,sea legs,3.75,R
+57403,51432,stories from the arabian nights,4.06,FP
+57425,51461,a pail of air,3.95,FP
+57452,51499,blueblood,3.96,MTC
+57483,51546,handyman,3.5050000000000003,R
+57500,51559,the fledgling,4.17,R
+57509,51571,subject to change,3.64,YA
+57511,51572,in good company,4.17,R
+57561,51644,the vicissitudes of evangeline,3.61,R
+57576,51662,breakdown,3.9564705882352946,MTC/R/YA
+57629,51712,a trace of memory,3.84,MTC/R
+57646,51727,satisfaction guaranteed,3.7920000000000003,FP/R
+57662,51740,don't look now,3.82,MTC
+57713,51797,to the highest bidder,3.683333333333333,FP/R
+57719,51801,the immortals,3.6609090909090907,FP/MTC/R
+57762,51844,someone to watch over me,3.8894736842105258,FP/MTC/R
+57788,51855,slave planet,3.23,R
+57856,51939,from now on,3.15,R
+57867,51950,the prodigal son,3.33,R
+57874,51956,the strange schemes of randolph mason,3.71,MTC
+58271,52521,grimm's fairy tales,4.1225,FP
+58421,52660,the seekers,4.37,FP
+58743,53102,the lonely,3.52,MTC/YA
+58750,53109,the witch,3.14,FP
+58914,53341,the dorrington deed-box,4.35,MTC
+59082,53581,flora,3.23,R
+59084,53583,ombra,3.66,FP
+59206,53758,down south,3.81,R
+59211,53765,kabumpo in oz,4.0,FP
+59216,53771,bee: the princess of the dwarfs,3.8,FP
+59272,53844,the land of oz,3.8299999999999996,FP
+59385,53989,the double life,3.67,R
+59390,53994,stella maris,3.73,FP/YA
+59488,54109,round the fire stories,3.99,MTC
+59572,54222,blood and sand,4.14,YA
+59583,54236,the intruder,3.3825000000000003,FP/MTC
+59615,54273,locked doors,4.07,MTC
+59993,54771,a prince of swindlers,3.39,MTC
+60067,54869,the clue,3.49,MTC
+60088,54895,limbo,3.44,FP/MTC
+60153,54969,sound,3.82,YA
+60186,55006,the sundial,3.62,FP/MTC
+60264,55101,the white room,3.75,MTC
+60315,55162,enchantment,3.624166666666667,FP/YA
+60362,55217,making his mark,3.33,R
+60394,55257,at close range,3.43,MTC/R
+60410,55276,twilight,3.757894736842105,FP/MTC/R/YA
+60634,55535,mightier than the sword,3.94,FP
+60702,55627,emmeline,3.98,R
+60742,55689,the clock struck one,4.06,MTC
+60808,55768,the guardsman,3.47,FP
+60832,55798,false evidence,4.0,MTC/R
+60857,55828,the confession: a novel,3.81,MTC
+60861,55831,the spider,5.0,FP/MTC
+60934,55941,beethoven,3.08,YA
+60940,55948,the abysmal brute,3.73,R
+60994,56013,the white dove,3.81,R/YA
+61099,56165,neither here nor there,4.18,FP
+61206,56310,the undercurrent,3.825,YA
+61323,56455,rebellion,3.8528571428571428,FP/R/YA
+61441,56612,my story,3.11,FP
+61539,56739,high society,3.69,R
+61599,56827,whitewash,3.56,MTC
+61645,56889,the blue star,3.26,FP
+61856,57166,just a girl,3.5433333333333334,R/YA
+62061,57423,the book of love,3.64,MTC/R
+62117,57489,omega: the last days of the world,3.14,FP
+62123,57496,the wanderers,3.88625,FP/R/YA
+62159,57531,mermaid,3.607142857142857,FP/MTC/R
+62192,57568,peter,3.996666666666666,MTC/YA
+62212,57592,love and marriage,4.15,R
+62246,57631,the power-house,3.43,MTC
+62275,57669,the problem of cell 13,3.74,MTC
+62460,57910,running free,4.21,FP/R
+62483,57939,the fall river tragedy: a history of the borden murders,3.55,MTC
+62979,58569,beyond the horizon,4.023999999999999,R/YA
+62998,58585,the prophet,3.8142857142857136,FP/MTC
+63020,58594,white lightning,3.5966666666666662,MTC/R
+63091,58673,it takes a thief,4.5175,MTC/R
+63102,58682,infinity's child,3.1,MTC
+63138,58725,quickie,3.86,R
+63164,58748,escape velocity,3.594,MTC/R/YA
+63249,58827,wedding day,4.23,R
+63282,58866,the murder on the links,3.772727272727272,MTC
+63299,58874,tarzan and the golden lion,3.76,FP
+63370,58953,heritage,3.8240000000000003,FP/YA
+63398,58980,a witch in time,2.9800000000000004,FP/R
+63504,59104,the dance,3.998,R
+63525,59125,aquarium,3.67,MTC
+63540,59142,the rover,3.82,FP
+63627,59242,witness,3.8882352941176475,MTC/R
+63672,59277,redeemed,4.2325,FP/R
+63696,59302,pioneers,3.85,R
+63721,59329,birthright,3.9369565217391305,FP/MTC/R/YA
+63756,59345,slow burn,3.9654999999999996,MTC/R/YA
+63901,59494,night court,4.56,MTC
+63922,59515,z,3.425,R/YA
+63953,59549,signs & wonders,3.04,YA
+63965,59561,war game,3.75,MTC
+63976,59575,dearest enemy,3.67,R
+64033,59643,family tree,4.05,R
+64042,59648,the jester,3.8819999999999992,FP/MTC
+64056,59653,call mr. fortune,3.57,MTC
+64140,59752,the moon maid,3.69,FP
+64195,59814,brainchild,3.675,MTC
+64228,59849,filthy rich,3.4085714285714284,MTC/R
+64238,59854,the cask,3.67,MTC
+64268,59893,the charing cross mystery,3.5,MTC
+64277,59901,fear,3.517391304347825,FP/MTC/R/YA
+64457,60093,cane,3.93,R
+64484,60125,the winding stair,3.92,R
+64529,60176,dancers in the dark,3.73,FP
+64538,60184,the story of king arthur and his knights,4.02,FP
+64624,60283,the birds and the bees,4.17,R
+64639,60303,the bridge,3.9085714285714284,FP/MTC/R/YA
+64708,60374,the clockwork man,3.65,FP
+64734,60405,the story of the grail and the passing of arthur,3.95,FP
+64741,60412,rx,3.56,YA
+64826,60460,the raider,3.45,R
+64833,60467,a question of identity,3.763333333333333,MTC
+64872,60515,homecoming,3.7975000000000003,FP/MTC/R/YA
+64912,60520,the marrying man,3.48,R
+64917,60525,the dinner club,3.08,MTC
+64919,60527,mr. justice maxell,3.4,MTC
+64934,60548,specimen,3.6,R
+64960,60580,the big blue soldier,3.81,R
+64976,60601,the flame,3.865,FP/R
+65011,60653,car pool,3.75,R
+65020,60664,pipe dream,3.99,MTC
+65066,60737,to each his own,3.88,MTC
+65109,60802,colin,3.6966666666666668,FP/R
+65112,60803,monument,3.9524999999999997,FP
+65138,60837,matchmaker,4.346666666666667,R
+65231,60963,the impersonator,3.6100000000000003,MTC/R
+65246,60976,rip van winkle,3.5900000000000003,FP
+65306,61050,lorelei,4.06,R
+65307,61051,out of mind,3.09,MTC
+65308,61052,spawning ground,4.29,MTC
+65327,61077,the king of elfland's daughter,3.83,FP
+65350,61096,diamonds,3.52,R/YA
+65403,61158,death and taxes,3.7099999999999995,MTC
+65412,61168,the man in the brown suit,3.93125,MTC
+65508,61262,poirot investigates,4.07,MTC
+65543,61288,the real thing,3.8500000000000005,R
+65617,61374,countdown,3.9254999999999987,MTC/R/YA
+65645,61387,rundown,2.76,YA
+65750,61530,outland,4.109999999999999,FP/R
+65771,61564,attitude,3.39,YA
+65894,61751,the book of the sword,3.615,FP/YA
+65932,61796,for the birds,4.43,MTC
+65962,61837,tarzan and the ant men,3.66,FP
+66028,61932,come and find me,3.13,MTC
+66053,61963,we,3.49,YA
+66114,62050,foreign exchange,3.69,MTC/R/YA
+66208,62171,out of this world,3.681538461538461,FP/R
+66268,62229,the story without an end,3.14,FP
+66412,62426,black-out,3.91,MTC
+66430,62453,achilles,3.24,YA
+66468,62503,summer of love,3.727333333333333,R/YA
+66697,62820,the fire within,3.365,FP/R/YA
+66703,62821,the poet,4.19,MTC
+66752,62876,doing good,3.69,R
+66781,62911,cattle,4.04,FP
+66817,62963,the astonishing adventure of jane smith,4.03,MTC
+66831,62979,the ivory tower,3.92,FP/YA
+67143,63404,galatea,3.73,MTC
+67167,63442,double trouble,3.7030000000000003,FP/R/YA
+67184,63451,california,3.9299999999999997,MTC/R
+67299,63613,the space between,3.918333333333332,FP/MTC/R/YA
+67340,63625,broken butterflies,3.41,FP/R
+67356,63645,the last monster,3.81,FP
+67370,63663,survival,3.5328571428571425,FP/MTC/R
+67385,63675,mutiny,4.0,FP/YA
+67392,63683,color blind,3.563,R/YA
+67462,63758,the moon and the sun,3.6,FP
+67478,63775,legend,3.9822222222222217,FP/R
+67543,63847,garden of evil,3.3699999999999997,MTC
+67555,63860,signal red,3.98,MTC
+67568,63874,the creatures that time forgot,4.18,FP
+67603,63917,lorelei of the red mist,3.5,FP
+67620,63944,tiger by the tail,3.7157142857142857,FP/MTC/R
+67643,63965,monster,3.779655172413793,FP/MTC/R/YA
+67701,63967,the timeless ones,4.26,FP
+67706,63972,the watchers,3.7333333333333334,FP/MTC
+67729,63990,palimpsest,3.61,FP
+67746,64009,it,4.19,MTC
+67807,64015,last call,3.767826086956521,FP/MTC/R
+67871,64071,open invitation,3.64,R
+67873,64072,lake of fire,4.28,MTC
+67913,64126,brother jonathan,4.33,FP
+67925,64141,slay-ride,3.77,MTC
+68175,64491,day of wrath,4.058000000000001,MTC
+68315,64634,labyrinth,3.8129999999999997,FP/MTC/R
+68357,64660,the serpent's tooth,4.11,MTC
+68373,64682,the painted veil,3.72,R
+68391,64702,ultimatum,3.539090909090909,FP/MTC/R/YA
+68487,64818,the way back,3.845,MTC/R
+68539,64880,the facts of life,3.87,FP
+68559,64907,the other man,3.73,MTC/R
+68581,64930,the goddess: a demon,3.3800000000000003,MTC
+68602,64963,heir apparent,4.003333333333334,FP/MTC/YA
+68662,65035,inheritance,3.9047619047619047,FP/MTC/R/YA
+68712,65075,look to the stars,3.9433333333333334,FP/R/YA
+68825,65207,women,3.84,FP
+68848,65238,the secret of chimneys,3.8442857142857148,MTC
+68897,65282,double identity,3.8044444444444445,MTC/R/YA
+68919,65298,the gift,3.823492063492064,FP/MTC/R/YA
+69024,65347,i'll see you in my dreams,3.83,YA
+69266,65553,inspector french's greatest case,3.72,MTC
+69290,65581,jean craig finds romance,1.33,YA
+69396,65728,the inquisitor,3.525,MTC/R
+69437,65769,return engagement,3.43,R
+69474,65800,the interloper,2.88,R
+69483,65812,survivors,3.77,MTC
+69504,65839,the stranger,3.75103448275862,MTC/R/YA
+69536,65843,hideout,3.8449999999999998,MTC/YA
+69542,65850,the house of spies,5.0,R
+69543,65853,the driver,4.1033333333333335,MTC
+69575,65885,dark destiny,3.8666666666666667,FP/R
+69605,65894,beyond the law,4.22,MTC
+69663,65939,fortune's fool,4.101428571428571,FP/MTC/R
+69675,65945,the toy,2.94,R
+69681,65950,deirdre,3.71,FP
+69687,65956,the beachcomber,3.75,R
+69719,65998,the witch's head,3.79,MTC
+69757,66044,cinders,3.66,FP
+69792,66081,the vault,3.55375,MTC/YA
+69953,66258,raw material,4.54,MTC
+70008,66324,pariah,3.81,FP/MTC
+70048,66365,vicksburg,3.72,MTC
+70059,66379,birthday present,3.35,MTC
+70061,66381,messenger,3.7723076923076917,FP/R/YA
+70124,66441,reputation,3.77,YA
+70153,66473,arthur,3.99,FP
+70159,66477,stern,4.37,R
+70165,66489,our lady of darkness,3.73,FP
+70369,66751,the heir,3.85125,FP/MTC/R/YA
+70402,66779,the strange likeness,4.3,MTC
+70411,66794,the heritage,3.665,R
+70449,66851,the prize,4.1209999999999996,MTC/R
+70702,67173,the missing will,4.19,R
+70755,67254,out of the woods,3.7771428571428567,FP/MTC/R
+70771,67269,against the tide,4.08,R
+70784,67288,the right thing,3.97,R
+70802,67316,the first,3.8325,FP/R/YA
+70810,67317,king of the hill,3.58,R
+70816,67324,placebo,3.5159999999999996,MTC/YA
+70865,67370,from missouri,3.26,R
+70902,67421,grist,3.62,YA
+70917,67436,autumn leaves,3.75,R
+70931,67455,rebuttal,3.36,YA
+71011,67550,troubled waters,3.866666666666666,FP/MTC/R
+71035,67580,under the skin,3.69,FP/MTC/R
+71046,67587,stroke of genius,3.5499999999999994,R
+71203,67785,the cat,3.72,MTC
+71280,67888,anticipation,3.96,R
+71290,67900,in the dead of night,3.1666666666666665,FP/MTC/R
+71294,67903,the pillars of hercules,3.0,FP
+71340,67977,not under the law,4.19,R
+71368,68003,the long way,3.84,FP
+71372,68006,recoil,3.64,MTC
+71441,68061,lud-in-the-mist,3.85,FP
+71500,68122,the hollow earth,3.45,FP
+71533,68161,trouble times two,4.42,R
+71540,68170,dream's end,3.96,R
+71582,68223,the fixer,3.5888888888888886,MTC
+71601,68236,the colour out of space,4.0075,FP
+71623,68256,rat race,3.92,MTC
+71635,68272,trouble,3.7817391304347834,MTC/R/YA
+71662,68277,the blood of the vampire,3.77,FP
+71669,68283,the call of cthulhu,4.040000000000001,FP
+71717,68325,nomad,3.8659999999999997,FP/MTC/R
+71729,68334,best laid schemes,3.83,R
+71817,68450,"easy come, easy go",3.77,R/YA
+71866,68517,auld lang syne,3.23,R
+71877,68530,crystals,3.4850000000000003,MTC/R
+71899,68553,the festival,3.43,FP
+71914,68569,the wyvern mystery,3.22,MTC
+71941,68600,picnic,3.9133333333333327,MTC/R
+72057,68748,peacemaker,4.0,FP
+72096,68800,angelica,4.09,MTC
+72120,68832,in self-defense,3.64,MTC
+72165,68903,the land of mist,3.01,FP
+72193,68930,beyond the wall,3.563333333333333,MTC/R
+72208,68950,twenty-three and a half hours' leave,4.35,MTC
+72245,69006,blindfold,3.6,FP
+72306,69087,the murder of roger ackroyd,4.198275862068966,MTC
+72382,69139,nothing,3.534,YA
+72402,69150,miracle,3.6283333333333334,R/YA
+72433,69191,the cave girl,3.69,FP
+72449,69210,awakening,3.744324324324324,FP/MTC/R/YA
+72487,69212,grounded,3.971666666666667,FP/R/YA
+72493,69213,the 13th juror,4.14,MTC
+72582,69322,the leading lady,3.5,R
+72608,69350,the vanishers,3.13,FP
+72661,69410,christina alberta's father,3.7,FP
+72788,69549,the painted room,3.55,FP
+72836,69613,storm,3.784545454545454,MTC/R/YA
+72907,69696,the star of india,3.22,R
+72910,69700,the case-book of sherlock holmes,4.200000000000001,MTC
+72963,69760,brothers and sisters,4.22,MTC
+72974,69773,the long patrol,4.1,FP
+72992,69789,the fellowship of the frog,3.64,MTC
+73050,69866,dark of the moon,3.5675,FP/R/YA
+73142,69988,the house on the cliff,3.4844444444444447,MTC/R
+73161,70002,the eternal savage,3.63,FP
+73165,70008,unnatural death,4.11,MTC
+73194,70037,the fog,3.8644444444444446,MTC/YA
+73217,70060,paul bunyan,3.8,FP
+73225,70073,caprice,3.313333333333333,R
+73260,70114,the big four,3.5500000000000003,MTC
+73325,70175,the secret of father brown,3.99,MTC
+73341,70195,pirates of venus,3.68,FP
+73347,70199,tanar of pellucidar,3.73,FP
+73375,70236,the secret of the old mill,3.82,MTC
+73384,70255,fancy free,3.2800000000000002,R
+73391,70262,the tithe,4.32,FP
+73416,70288,conjure wife,3.86,FP
+73438,70304,the inquisition,4.013333333333333,FP/YA
+73473,70347,momentum,3.835,R/YA
+73484,70361,the terror,3.23,MTC
+73501,70382,the music of the spheres,3.675454545454545,MTC/R/YA
+73556,70432,clouds of witness,4.04,MTC
+73598,70446,olivia,3.624,FP/R
+73630,70476,india,4.27,YA
+73632,70478,the silver key,3.723333333333333,FP
+73636,70480,old cape cod,2.12,MTC
+73642,70486,the lurking fear,3.728,FP
+73647,70487,a new name,3.93,R
+73675,70520,naomi,3.55,FP/MTC
+73681,70525,sahara,3.95,MTC
+73694,70536,the land of hidden men,3.8,FP
+73698,70540,skulls in the stars,3.99,FP
+73699,70541,star bright,4.06,R
+73700,70543,color,3.67,R
+73722,70570,red shadows,3.6849999999999996,FP/R
+73782,70641,three little maids,5.0,MTC
+73791,70651,passion fruit,3.575,R
+73793,70652,at the mountains of madness,3.919999999999998,FP
+73831,70653,rattle of bones,3.49,FP
+73927,70780,big lake,3.67,MTC
+73947,70811,gloria,3.03,MTC
+73962,70830,the shadow kingdom,3.4,FP
+73979,70849,rodeo,3.04,R
+73985,70855,lilith,3.5976190476190473,FP/MTC/YA
+74028,70882,the clue of the new pin,3.53,MTC
+74047,70912,the curse of yig,3.64,FP
+74071,70944,knock three-one-two,3.84,MTC
+74074,70950,in memoriam,3.6199999999999997,FP/R
+74115,71002,debits and credits,4.27,MTC
+74151,71052,the dream snake,3.62,FP
+74160,71067,mary rose,3.54,FP/MTC
+74175,71086,the outcast,4.015000000000001,FP/R
+74183,71094,re-creations,4.21,R
+74185,71096,the nightingale,3.8225000000000002,FP/R
+74189,71097,the unwelcome child,3.28,MTC
+74242,71167,through the gates of the silver key,3.78,FP
+74243,71168,black canaan,3.82,FP
+74305,71253,cleopatra's needle,4.08,FP
+74329,71285,dead letters,3.59,MTC
+74377,71348,easy money,3.3922222222222227,MTC
+74388,71351,murder in the maze,3.66,MTC
+74407,71376,the strength of love,4.3,R
+74413,71382,hold fast,3.9133333333333336,MTC/R/YA
+74461,71450,my heart's in the highlands,4.11,R
+74567,71586,deadline,3.870545454545455,FP/MTC/R/YA
+74656,71637,the enemy,4.125555555555555,MTC/YA
+74671,71644,the chase,3.7875000000000005,FP/MTC/R
+74697,71653,pittsburgh,3.0,MTC
+74710,71669,how to build a house,3.7000000000000006,YA
+74714,71671,innocent,3.8878260869565238,MTC/R/YA
+74762,71709,lady jane,3.67,R
+74776,71729,seven daughters,4.2,R
+74787,71744,a long way from home,3.87,YA
+74815,71779,the language of flowers,3.96,R
+74818,71782,steel,3.41,FP
+74838,71800,formula for murder,3.73,MTC
+74844,71810,the burning world,3.94,FP/YA
+74899,71867,the leaf,4.45,FP
+74907,71879,the tarzan twins,3.56,FP
+74947,71929,the black flemings,3.74,R
+74966,71951,brothers in arms,3.73,MTC/R
+74998,71990,dante,4.02,R
+75030,72021,the dark night,4.16,R
+75033,72026,infiltration,3.6620000000000004,MTC/R/YA
+75043,72033,the woods,4.04,MTC
+75084,72057,ironheart,4.07,FP/R
+75096,72066,contraband,3.52,MTC
+75128,72104,interference,3.8250000000000006,MTC/R/YA
+75209,72180,requiem,3.942,FP/MTC/R/YA
+75227,72191,second chance,3.870833333333333,FP/MTC/R/YA
+75300,72223,lolly willowes,3.7157142857142853,FP
+75317,72235,the ponson case,3.44,MTC
+75373,72297,cobra,3.83,MTC
+75390,72316,angel esquire,3.08,MTC
+75397,72326,chains,3.578888888888889,FP/R
+75417,72338,the right side of the tracks,2.64,R
+75448,72381,tantalus,3.59,R
+75451,72388,the house,3.6439999999999997,FP/MTC/R/YA
+75482,72397,phoenix,3.901764705882353,FP/MTC/R/YA
+75499,72398,the right hand,3.62,MTC
+75503,72403,and both were young,3.86,YA
+75512,72410,the walls,4.15,MTC
+75532,72431,down to earth,3.3433333333333337,FP/R
+75627,72462,the rasp,3.56,MTC
+75652,72498,war in heaven,3.8239999999999994,FP
+75661,72504,finders keepers,3.848620689655173,FP/MTC/R
+75710,72528,thicker than water,3.7515151515151515,FP/MTC/R/YA
+75783,72581,lady molly of scotland yard,3.4,MTC
+75791,72585,the viaduct murder,3.49,MTC
+75802,72610,the christmas gift,3.85,R
+75844,72662,a time to die,4.18,MTC/R
+75870,72697,the vow,3.6866666666666665,FP/R/YA
+75915,72742,a christmas prayer,3.99,R
+75923,72752,rose cottage,3.4900000000000007,MTC
+75943,72771,the sea mystery,3.81,MTC
+75952,72782,as a thief in the night,3.79,MTC
+75974,72824,the mystery of the blue train,3.730555555555556,MTC
+75995,72828,a candle in the wind,4.07,R/YA
+76003,72840,the missing chums,3.84,MTC
+76012,72855,the unpleasantness at the bellona club,4.0600000000000005,MTC
+76029,72869,meet the tiger,3.71,MTC
+76037,72883,the layton court mystery,3.26,MTC
+76050,72904,within these walls,3.59,MTC
+76057,72909,tumbleweeds,3.64,R
+76061,72913,beyond the stars,3.772,FP/R
+76079,72930,the juggler,3.33,FP/YA
+76094,72948,annihilation,3.63,FP
+76100,72958,hunting for hidden gold,3.87,MTC
+76105,72966,the horror at red hook,3.1499999999999995,FP
+76117,72972,money for nothing,3.61,MTC
+76124,72985,the tower,3.834117647058824,FP/MTC/R/YA
+76215,73104,israel rank,3.99,MTC
+76243,73144,lady chatterley's lover,3.4900000000000015,R
+76335,73147,the legacy,3.681052631578947,FP/MTC/R/YA
+76358,73155,ashes to ashes,3.6804545454545448,FP/MTC/YA
+76380,73156,out of nowhere,3.8986666666666663,FP/MTC/R/YA
+76407,73175,static,3.576666666666667,FP/MTC/R/YA
+76426,73177,cool air,3.643333333333333,FP
+76431,73181,the shadow over innsmouth,4.18,FP
+76438,73182,the quest of iranon,3.49,FP
+76444,73188,possession,3.7527999999999997,FP/MTC/R/YA
+76485,73217,mission,4.11,FP
+76499,73233,the haunter of the dark,3.88,FP
+76540,73244,salvage,3.886363636363637,FP/MTC/R/YA
+76572,73250,there is a tide,3.7,MTC
+76597,73285,the city,3.796666666666667,FP/MTC
+76620,73288,the survivors,3.7215384615384606,FP/MTC/R
+76635,73295,lord peter views the body,4.16,MTC
+76646,73308,love,3.6239999999999997,R
+76661,73324,sun and moon,3.505,FP/R/YA
+76719,73402,fortune,3.7866666666666666,FP/MTC/YA
+76729,73414,the adventuress,3.8,MTC/R
+76737,73421,be not afraid,3.5499999999999994,FP/R/YA
+76770,73468,code,4.259999999999999,YA
+76797,73505,salute,4.39,MTC
+76815,73527,messiah,4.1814285714285715,MTC/R
+76830,73541,into the blue,3.9910000000000005,MTC/R
+76840,73542,out of the blue,3.9368181818181824,FP/R/YA
+76866,73547,the case of charles dexter ward,4.196363636363637,FP
+76879,73550,the other half,3.434,FP/R
+76907,73572,the shadow girl,3.8033333333333332,FP/YA
+76910,73575,the hounds of tindalos,3.92,FP
+76943,73612,the murderer,3.64,MTC
+76950,73619,one good turn,3.795833333333333,MTC/R
+76962,73620,the island,3.6287096774193546,FP/MTC/R/YA
+77003,73638,the disciple,4.0025,FP/MTC
+77031,73673,benighted,3.62,FP/MTC
+77038,73678,a trick of the mind,3.47,MTC
+77076,73727,metropolis,3.86,MTC
+77079,73729,the shooting party,3.91,MTC
+77086,73739,the river,3.6574999999999998,MTC/R/YA
+77131,73771,the house without a key,3.81,MTC
+77132,73772,love and liberty,4.2,R
+77138,73782,what i believe,3.22,YA
+77272,74011,a good woman,3.8699999999999997,R
+77315,74074,the cottage,3.8200000000000003,R
+77350,74124,in the line of duty,3.23,R
+77383,74168,independence day,3.51,R/YA
+77400,74188,the web,3.54,FP
+77577,74357,the whore,3.35,FP/R
+77608,74416,proteus,3.79,MTC
+77619,74435,the champion,4.111111111111111,FP/MTC/R
+77633,74442,dragon's teeth,4.04,FP/MTC
+77639,74452,humbug,3.77,R
+77727,74595,the president's daughter,3.839230769230769,MTC/R/YA
+77754,74625,cinderella's prince,3.84,R
+77783,74670,loved and lost,4.5,R
+77861,74791,round robin,3.5949999999999998,R
+77878,74818,anonymity,3.7800000000000002,R/YA
+77927,74902,madeline,3.85,FP
+77955,74947,fairy tales,4.236000000000001,FP
+78000,75006,fair play,3.865,R
+78007,75012,the mystery of cabin island,3.8,MTC
+78036,75051,borderland,4.3933333333333335,MTC/YA
+78097,75096,boots,3.65,FP/R
+78123,75130,tex,3.8000000000000003,YA
+78143,75155,silver linings,3.9244444444444446,FP/R
+78182,75193,blindness,3.87,R
+78188,75203,chemistry for beginners,3.51,R
+78202,75222,the draycott murder mystery,3.97,MTC
+78209,75233,dragon moon,4.03,FP/R
+78217,75240,suspense,3.61,MTC
+78222,75244,the shadow of the wolf,3.57,MTC
+78226,75248,pegasus,3.7271428571428578,FP/MTC/R
+78244,75258,the perfume of the lady in black,3.59,MTC
+78263,75288,the seven dials mystery,3.7800000000000002,MTC
+78289,75310,the secret of the caves,3.84,MTC
+78295,75318,the duke of york's steps,3.56,MTC
+78307,75334,the girls,3.482,MTC/YA
+78349,75359,the crime at black dudley,3.65,MTC
+78353,75364,enemies,3.875,FP/R
+78368,75385,jessie,3.816666666666667,MTC/R
+78397,75422,the sirens,4.13,MTC
+78406,75436,the desert moon mystery,2.67,MTC
+78421,75463,red love,3.81,YA
+78429,75475,the girl he left behind,3.846,R/YA
+78434,75476,the poisoned chocolates case,3.73,MTC
+78459,75506,asphodel,4.46,FP/R
+78461,75507,pistols for two,3.84,R
+78495,75547,beauvallet,3.5999999999999996,R
+78507,75552,wild oats,3.864,R
+78519,75562,"the assassination bureau, ltd.",3.76,MTC
