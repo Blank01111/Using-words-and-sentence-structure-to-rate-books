@@ -35,3 +35,11 @@ The distribution of the proportion of unique adjectives is extremely right-skewe
 
 <img width="867" height="560" alt="Screenshot From 2026-12-09 13-31-30" src="https://github.com/user-attachments/assets/e6b9256f-aee5-4958-b7e9-319b00cfa29b" />
 
+Like adjectives, the proportion of unique verbs is very right-skewed with a mode of about 0.1, a mean of 0.2312, and a median of 0.1800. The mean being much higher than the median shows just how right-skewed it is. With a small median, most of the verbs in our books' samples are not unique. The minimum was 0.0510, which means the verbs were very repetitive and the maximum was 0.7736. From the boxplot, many books were classed as outliers having larger than expected unique verbs. 
+
+#### Proportion of sentences with Noun + Verb + Adjective pattern
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 13-39-40" src="https://github.com/user-attachments/assets/dedddf4a-cf78-488c-911c-6210e52fd02f" />
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 13-39-54" src="https://github.com/user-attachments/assets/80d1ab97-4072-4e23-ab43-04b10c3c4790" />
+
