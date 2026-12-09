@@ -95,3 +95,10 @@ The genres FP (Fantasy Paranormal), MTC (Mystery Thriller Crime), and R (Romance
 
 <img width="895" height="565" alt="Screenshot From 2026-12-09 15-13-40" src="https://github.com/user-attachments/assets/0dcd0723-8e9d-41f9-b1b7-98a2c0b380c7" />
 
+The proportion of unique adjectives and unique verbs are the most linearly correlated variables with correlation 0.9517. This means that as the proportion of unique adjectives increases, the proportion of unique verbs increases linearly as well. The proportion of sentences with structure noun + verb + adjective and entropy have correlation 0.9396. So as one increases, so does the other. This is not too surprising given that the proportion of sentences with noun + verb + adjective is used to calculate the entropy. With a correlation of 0.7707, average sentence length and standard deviation of sentence length increase linearly together quite strongly. None of the variables are closely correlated with average rating each having a scatterplot of no or an unknown pattern. 
+
+## Methods
+
+
+
+### Hierarchical modelling
