@@ -70,3 +70,16 @@ The entropy of basic sentences is extremely left-skewed though with very little 
 The distribution of average sentence length is extremely right-skewed. Its standard deviation (31.9981) and interquartile range (34.6426) indicate it is very spread out. With an average sentence length of 91.6486 and median 84.5800 are on the much longer side. This is no surprise as the Gutenberg project only has more old fashion books which tend to have longer sentences. Its maximum value was 302.7414, which is huge, and a minimum of 29.7171 is still reasonably large. A quick note is that some unnecessary text was kept even after cleaning, which does not tend to have full stops. These could possibly correspond to books having a much larger sentence length on average. Unsurprisingly, many of the books with large average sentence lengths are flagged as possible outliers. 
 
 #### Standard deviation of sentence lengths
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 14-52-38" src="https://github.com/user-attachments/assets/ece7dc26-9ac1-4333-a95b-538fe010ce28" />
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 14-52-49" src="https://github.com/user-attachments/assets/0628c330-03b5-48f7-b6c9-248f8dd20e26" />
+
+The histogram for the standard deviation of sentence lengths is extremely right-skewed. Its mean of 74.6925 and median of 67.5212 show a lot of variability of the sentence lengths of our books. Again, this could easily come down to the unwanted text in our books not being removed properly. The variability of sentence lengths of these books seem to change drastically from book to book with this variable having a large interquartile range of 28.6292 and standard deviation of 33.8035.  The maximum here is 502.199 which is huge but when inspecting the text of this book it was deemed to be fine and can be used for analysis. Unsurprisingly, many of the higher standard deviations of sentence lengths were flagged as potential outliers by the boxplot. 
+
+#### Average rating
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 15-00-29" src="https://github.com/user-attachments/assets/b46d84ec-c284-460e-8718-923700f65348" />
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 15-00-42" src="https://github.com/user-attachments/assets/673c8ed0-e255-4b5e-8bf4-4a2084fa0266" />
+
