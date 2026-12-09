@@ -22,3 +22,16 @@ Looking at the average sentence lengths, we have a maximum of 3693. This is huge
 
 #### Proportion of unique adjectives
 
+<img width="866" height="546" alt="Screenshot From 2026-12-09 13-26-23" src="https://github.com/user-attachments/assets/a01e681f-f209-4b5f-ae8b-805930bad2e9" />
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 13-27-17" src="https://github.com/user-attachments/assets/caf96a12-05d1-4e07-9028-a84edfdd0a15" />
+
+The distribution of the proportion of unique adjectives is extremely right-skewed. It has a mode at about the 0.22 to 0.27 interval showing most books have a relatively small proportion of unique adjectives. The mean and median proportion were 0.3226 and 0.2691 respectively. With a relatively large standard deviation (0.1478) and interquartile range (0.1837), its distribution is spread out. Its boxplot labels several large proportions as potential outliers. Its maximum was 0.8462 and its minimum was 0.0894. 
+
+#### Proportion of unique verbs
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 13-30-41" src="https://github.com/user-attachments/assets/4d0ca9b2-ff9a-45ff-8d03-ed1a12ea618a" />
+
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 13-31-30" src="https://github.com/user-attachments/assets/e6b9256f-aee5-4958-b7e9-319b00cfa29b" />
+
