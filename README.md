@@ -61,6 +61,12 @@ From the histogram of the proportion of sentences with structure noun then verb 
 
 The entropy of basic sentences is extremely left-skewed though with very little variability. Its standard deviation (0.0003) and interquartile range (0.0004) show how little the books vary with this variable. This means each book seems to be as varied and surprising as each other in terms of basic sentence structures. With an average Shannon entropy of 1.0981, the basic sentences are relatively spread out and uncertain. From the boxplot, we can see a large proportion of observations were classed as possible outliers most likely due to the dismal spread of this variable. 
 
+#### Average sentence length
+
 <img width="867" height="560" alt="Screenshot From 2026-12-09 14-37-17" src="https://github.com/user-attachments/assets/411c4bc0-4b53-4794-b971-a2a3fd38a7a6" />
 
 <img width="867" height="560" alt="Screenshot From 2026-12-09 14-37-24" src="https://github.com/user-attachments/assets/25eea50c-22bb-49c1-a231-d6618f481ead" />
+
+The distribution of average sentence length is extremely right-skewed. Its standard deviation (31.9981) and interquartile range (34.6426) indicate it is very spread out. With an average sentence length of 91.6486 and median 84.5800 are on the much longer side. This is no surprise as the Gutenberg project only has more old fashion books which tend to have longer sentences. Its maximum value was 302.7414, which is huge, and a minimum of 29.7171 is still reasonably large. A quick note is that some unnecessary text was kept even after cleaning, which does not tend to have full stops. These could possibly correspond to books having a much larger sentence length on average. Unsurprisingly, many of the books with large average sentence lengths are flagged as possible outliers. 
+
+#### Standard deviation of sentence lengths
