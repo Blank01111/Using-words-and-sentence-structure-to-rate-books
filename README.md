@@ -89,3 +89,9 @@ The average ratings of books seem to be quite symmetric with the mean (3.7054) b
 
 <img width="867" height="560" alt="Screenshot From 2026-12-09 15-08-19" src="https://github.com/user-attachments/assets/cb98b97a-6a57-405f-bf53-19139071fa30" />
 
+The genres FP (Fantasy Paranormal), MTC (Mystery Thriller Crime), and R (Romance) all had considerably larger counts than the others meaning these are the most prevalent genres in our sample. The rest have counts of less than 100. The least number of observations was the genre FP/MTC/YA (Fantasy Paranormal/Mystery Thriller Crime/ Young Adult) with only 18 occurrences. 
+
+#### Correlations
+
+<img width="895" height="565" alt="Screenshot From 2026-12-09 15-13-40" src="https://github.com/user-attachments/assets/0dcd0723-8e9d-41f9-b1b7-98a2c0b380c7" />
+
