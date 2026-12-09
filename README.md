@@ -10,4 +10,9 @@ The data set for the Gutenberg project does not contain average ratings. In fact
 
 The first thing we did was used the Gutenberg project metadata’s language code variable to only include English books. We then read in the ratings file with a genre added to each as described above. We then combined these book ratings files. The titles for all the books in this file and the Gutenberg metadata file were set to lower case and matched by the title of both datasets combined into our final ratings data set. We then have the title, e-text number, genre, and average ratings of all titles in both data sets that were combined. 
 
-With this final data set we still had one more problem the books titles were not unique. Several books were in many of the ratings data sets, and the Gutenberg project had repeated titles. We then averaged each rating and only kept 1 entry per book. For the new genre column, if the books were in the young adult and romance category say we created a new code of R/YA. We did this for each book with different codes for which genre files they were in. 
+With this final data set we still had one more problem the books titles were not unique. Several books were in many of the ratings data sets, and the Gutenberg project had repeated titles. We then averaged each rating and only kept 1 entry per book. For the new genre column, if the books were in the young adult and romance category say we created a new code of R/YA. We did this for each book with different codes for which genre files they were in. With this data set, we used Python’s nltk library to collect the variables for our final model. Please note that when running this code, it will take a long time to run. We used the simple cleaner function from the Gutenberg cleaner library. This removes most of the not needed text but not always all of it. This created uncertainty inside the data set that we will have to deal with properly. We will return to this point later. 
+
+## Exploratory data analysis
+
+### Potential outliers
+
