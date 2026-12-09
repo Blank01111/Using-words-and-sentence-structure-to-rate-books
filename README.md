@@ -17,7 +17,7 @@ The sentence structures used for the entropy are:
 * Noun + Verb + Noun + Noun
 * Noun + Verb + Noun + Adjective
 
-We will use the Shannon entropy as it is a simple measure of the amount of variability present inside the values. 
+I chose these sentences as they are the basic building blocks of English writing and literature. Other sentence structures like noun + verb + noun were not used as we would double count sentences like the sentence, we chose namely noun + verb + noun + noun. We will use the Shannon entropy as it is a simple measure of the amount of variability present inside the values. 
 ## Exploratory data analysis
 
 ### Potential outliers
