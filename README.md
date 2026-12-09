@@ -55,3 +55,8 @@ From the histogram of the proportion of sentences with structure noun then verb 
 
 #### Entropy of basic sentences
 
+<img width="867" height="560" alt="Screenshot From 2026-12-09 14-21-28" src="https://github.com/user-attachments/assets/9dda5f2d-20e7-453c-b3fc-013f579e07ec" />
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 14-21-37" src="https://github.com/user-attachments/assets/2f0d49a1-d60e-42b1-ac3a-49218b9fd75a" />
+
+The entropy of basic sentences is extremely left-skewed though with very little variability. Its standard deviation (0.0003) and interquartile range (0.0004) show how little the books vary with this variable. This means each book seems to be as varied and surprising as each other in terms of basic sentence structures. With an average Shannon entropy of 1.0981, the basic sentences are relatively spread out and uncertain. From the boxplot, we can see a large proportion of observations were classed as possible outliers most likely due to the dismal spread of this variable. 
