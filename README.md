@@ -12,11 +12,19 @@ The first thing we did was used the Gutenberg project metadata’s language code
 
 With this final data set we still had one more problem the books titles were not unique. Several books were in many of the ratings data sets, and the Gutenberg project had repeated titles. We then averaged each rating and only kept 1 entry per book. For the new genre column, if the books were in the young adult and romance category say we created a new code of R/YA. We did this for each book with different codes for which genre files they were in. With this data set, we used Python’s nltk library to collect the variables for our final model. Please note that when running this code, it will take a long time to run. We used the simple cleaner function from the Gutenberg cleaner library. This removes most of the not needed text but not always all of it. This created uncertainty inside the data set that we will have to deal with properly. We will return to this point later. 
 
+The sentence structures used for the entropy are: 
+* Noun + Verb + Adjective
+* Noun + Verb + Noun + Noun
+* Noun + Verb + Noun + Adjective
+
+We will use the Shannon entropy as it is a simple measure of the amount of variability present inside the values. 
 ## Exploratory data analysis
 
 ### Potential outliers
 
 Looking at the average sentence lengths, we have a maximum of 3693. This is huge and incredibly unlikely. Looking at the books with this value, we found they were all foreign books. We then removed these observations. Looking at all books with an average sentence length greater than 200, we found 2 things. First, there were books with more than we wanted with legal text not fully gone, chapter indexes we don’t want, and long introductions that are not needed. We kept these books as, I'm sure; if we were to inspect other books, we would find similar things. We also found other books just had legal text and nothing out. These ones we removed. 
+
+There are also books with the proportion of sentences with a noun followed by a verb, then an adjective is 1. When investigating these 5 books, just had a short description about its eBook. These were removed. Others were songs or poems. I decided to keep these books to keep the variability of the data. 
 
 ### Visualising the data
 
@@ -42,4 +50,8 @@ Like adjectives, the proportion of unique verbs is very right-skewed with a mode
 <img width="867" height="560" alt="Screenshot From 2026-12-09 13-39-40" src="https://github.com/user-attachments/assets/dedddf4a-cf78-488c-911c-6210e52fd02f" />
 
 <img width="867" height="560" alt="Screenshot From 2026-12-09 13-39-54" src="https://github.com/user-attachments/assets/80d1ab97-4072-4e23-ab43-04b10c3c4790" />
+
+From the histogram of the proportion of sentences with structure noun then verb then adjective, is very symmetric. The mean (0.9354) being almost identical to the median (0.9347) supports this. With a minimum of 0.8491, it seems all of the books in this data set are very descriptive as you would hope. This variable is not very spread out though with a standard deviation of 0.0211 and interquartile range of 0.0269. From the boxplot, a few of the higher and lower observations are marked as potential outliers. 
+
+#### Entropy of basic sentences
 
