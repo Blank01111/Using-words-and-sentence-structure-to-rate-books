@@ -83,3 +83,9 @@ The histogram for the standard deviation of sentence lengths is extremely right-
 
 <img width="867" height="560" alt="Screenshot From 2026-12-09 15-00-42" src="https://github.com/user-attachments/assets/673c8ed0-e255-4b5e-8bf4-4a2084fa0266" />
 
+The average ratings of books seem to be quite symmetric with the mean (3.7054) being like the median (3.72). With quite a small standard deviation (0.3582) and interquartile range (0.4219), the average ratings for these books are not too spread out from one another. The minimum or worst book had an average rating of 1.33 while the best had a perfect rating of 5 out of 5. Books with smaller and larger than expected average ratings have been classed as potential outliers by the boxplot. 
+
+#### Genre
+
+<img width="867" height="560" alt="Screenshot From 2026-12-09 15-08-19" src="https://github.com/user-attachments/assets/cb98b97a-6a57-405f-bf53-19139071fa30" />
+
