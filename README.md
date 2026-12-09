@@ -16,3 +16,9 @@ With this final data set we still had one more problem the books titles were not
 
 ### Potential outliers
 
+Looking at the average sentence lengths, we have a maximum of 3693. This is huge and incredibly unlikely. Looking at the books with this value, we found they were all foreign books. We then removed these observations. Looking at all books with an average sentence length greater than 200, we found 2 things. First, there were books with more than we wanted with legal text not fully gone, chapter indexes we don’t want, and long introductions that are not needed. We kept these books as, I'm sure; if we were to inspect other books, we would find similar things. We also found other books just had legal text and nothing out. These ones we removed. 
+
+### Visualising the data
+
+#### Proportion of unique adjectives
+
