@@ -189,11 +189,11 @@ $$
 Which is non-informative. What this means loosely speaking, is that we let the data itself decide the final model (or posterior). The final model is given by: 
 
 $$
-\alpha, \beta_1, \beta_2, \beta_3, \beta_4, \beta_5, , \beta_6 \mid X, \tau N(\hat(\underline{\beta}), \frac{1}{\tau}X^{T}X)
+\alpha, \beta_1, \beta_2, \beta_3, \beta_4, \beta_5, , \beta_6 \mid X, \tau N(\hat{\underline{\beta}}, \frac{1}{\tau}X^{T}X)
 $$
 
 $$
-\tau \mid X \sim Gamma\left(\frac{n - r}{2}\right, 0.5)
+\tau \mid X \sim Gamma\left(\frac{n - r}{2}, 0.5\right)
 $$
 
 or
