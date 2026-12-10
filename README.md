@@ -186,3 +186,20 @@ $$
 \frac{1}{\tau} 
 $$ 
 
+Which is non-informative. What this means loosely speaking, is that we let the data itself decide the final model (or posterior). The final model is given by: 
+
+$$
+\alpha, \beta_1, \beta_2, \beta_3, \beta_4, \beta_5, , \beta_6 \mid X, \tau N(\hat(\underline{\beta}), \frac{1}{\tau}X^{T}X)
+$$
+
+$$
+\tau \mid X \sim Gamma\left(\frac{n - r}{2}\right, 0.5)
+$$
+
+or
+
+$$
+\tau \mid X \sim Gamma(1039.5, 0.5)
+$$
+
+where $\alpha$, $\beta_1$, $\beta_2$, $\beta_3$, $\beta_4$, $\beta_5$, $\beta_6$ are the intercept, and coefficients for the proportion of unique adjectives, the proportion of unique verbs, the proportion of sentences with structure noun + verb + adjective, entropy of basic sentences, average sentence length and the standard deviation of sentence lengths respectively. $(\underline{\beta})$ is the maximum likelihood estimation of these coefficients (what we would get if we treated the betas as constant with standard regression) and $X^{T}$ is the transpose of the data matrix excluding the genre average ratings. 
