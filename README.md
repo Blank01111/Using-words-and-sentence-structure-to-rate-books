@@ -258,3 +258,7 @@ The residual plot above shows no pattern, and the points seem to be equally scat
 Looking at the normal qq-plot though, we cannot say that the error terms approximately come from a normal distribution. If they were they would all lie very close to the red normal line. This is not the case for the end points which diverge a lot. We would expect some divergence though with 2086 observations; this should be less so. 
 
 ## Conclusion
+
+In this analysis, we have used books from the Gutenberg project and ratings from good reads to build a data set based on these books. We have used a normal hierarchical model to see if we can find models for the average ratings of books based on their genre. We found that the 15 models are very similar and it is possible that there is no clear split between them. In the future though, I would like to combine some of them to get bigger (and hopefully) better splits. We used a Bayesian linear model on our other explanatory variables to predict the books' average rating obtaining an RMSE of 0.3390. This model is not valid though as the random errors were not approximately normally distributed. 
+
+## References
