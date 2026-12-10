@@ -160,3 +160,7 @@ Average ratings for FP/MTC/R, R/YA, MTC/YA, MTC/R/YA, MTC/R, and FP books all ar
 
 <img width="913" height="561" alt="Screenshot From 2026-12-10 07-32-15" src="https://github.com/user-attachments/assets/09deb863-c11a-40ce-8c49-0bbdd2ac9228" />
 
+The average ratings of the genres FP/R/YA, FP/YA, and MTC have are distribution with similar centres with sample means 3.8029, 3.7958, and 3.7907 respectively. FP/R/YA seems to be the most popular genre from this posterior, above all the others. It is also the most variable in this subgroup with standard deviation and 95% interval 0.0616 (3.6790, 3.9210). The standard deviations and 95% confidence intervals for FP/YA and MTC genre books are 0.0353 (3.7230, 3.8613) and 0.0418 (3.7050, 3.8698) respectively. 
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 07-49-55" src="https://github.com/user-attachments/assets/a90a1d9b-4763-4817-b44e-b22569590379" />
+
