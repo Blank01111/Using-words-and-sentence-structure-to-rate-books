@@ -99,6 +99,7 @@ The proportion of unique adjectives and unique verbs are the most linearly corre
 
 ## Methods
 
-
+Here we have 2 areas of variability. The first is in the uncertainty we have from the data itself that you have in any analysis. The second is the accuracy of the data due to things like non-removal of unwanted text. I feel moving forward that treating our random variables as known and fixed is not a good idea due to the second area of variability. Instead, we will treat them as uncertain; that is a Bayesian approach. This will give us a method to assess and hopefully make sense of this dataset. 
 
 ### Hierarchical modelling
+
