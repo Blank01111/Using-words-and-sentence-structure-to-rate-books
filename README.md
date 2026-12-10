@@ -227,6 +227,16 @@ For ease of use, we will sample from these distributions directly, using the $\t
 
 <img width="913" height="561" alt="Screenshot From 2026-12-10 09-18-16" src="https://github.com/user-attachments/assets/54bbade0-19ee-4d78-b345-94da4b8eca0d" />
 
+Notice that none of the 95% confidence intervals contain 0. This means if we were to test at the 5% significance level for any of the variables if any coefficients are 0 (have no effect on the model) we couldn’t say they are. 
+
+The intercept is the average rating if all other variables are 0. Here that is nonsensical as that would just be a completely empty book, and a rating cannot be above 5. The other mean values here determine how the average rating here determines how the average rating would change based on an increase of 1 for each variable. Here, though, due to the prior we used, would just be the predicted coefficient for just a normal linear model. 
+
+The beauty of this approach is that we can get a more accurate model by now using the samples to predict the average rating. To do this, we calculated the predicted average rating for each set of samples (our sampled line) and then averaged all the predictions for each set of inputs. Overall, we got a RMSE of 0.3390. That is we were out on average by 0.3390 which is amazing. We still need to check the modelling assumptions though. 
+
+#### Checking the modelling assumptions
+
+
+
 <img width="913" height="561" alt="Screenshot From 2026-12-10 09-18-45" src="https://github.com/user-attachments/assets/c60aefe7-db3b-42bd-a0d9-c631025d5713" />
 
 <img width="913" height="561" alt="Screenshot From 2026-12-10 09-19-21" src="https://github.com/user-attachments/assets/12d04f39-db97-4c1a-b627-d647cdd802ad" />
