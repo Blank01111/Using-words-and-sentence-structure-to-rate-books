@@ -103,3 +103,8 @@ Here we have 2 areas of variability. The first is in the uncertainty we have fro
 
 ### Hierarchical modelling
 
+Here our model is: 
+
+$$
+Y_i \mid \mu_j, \Psi, \tau \sim N(\mu_j, \Psi)
+$$
