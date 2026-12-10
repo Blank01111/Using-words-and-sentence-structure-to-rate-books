@@ -262,3 +262,7 @@ Looking at the normal qq-plot though, we cannot say that the error terms approxi
 In this analysis, we have used books from the Gutenberg project and ratings from good reads to build a data set based on these books. We have used a normal hierarchical model to see if we can find models for the average ratings of books based on their genre. We found that the 15 models are very similar and it is possible that there is no clear split between them. In the future though, I would like to combine some of them to get bigger (and hopefully) better splits. We used a Bayesian linear model on our other explanatory variables to predict the books' average rating obtaining an RMSE of 0.3390. This model is not valid though as the random errors were not approximately normally distributed. 
 
 ## References
+
+75,000+ gutenberg books and metadata 2025 (no date). Available at: https://www.kaggle.com/datasets/lokeshparab/gutenberg-books-and-metadata-2025 (Accessed: August 23, 2026).
+
+Goodreads datasets (no date). Available at: https://cseweb.ucsd.edu/~jmcauley/datasets/goodreads.html?googsrc=ai-uk (Accessed: August 25, 2026).
