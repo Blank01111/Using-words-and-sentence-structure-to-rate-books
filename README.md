@@ -150,3 +150,9 @@ On testing my code though, the distribution converged with burn in period of 0 a
 
 #### Analysing our posteriors
 
+Again, the abbreviations of the genres are Young Adults (YA), Romance (R), Mystery Thriller Crime (MTC), and Fantasy Paranormal (FP). 
+
+The samples for $\mu_2$ (FP/MTC) and $\mu_{15}$ (YA) are very similar with average ratings centred about 3.7174 and 3.7284 respectively. The YA books have a higher variance of 0.0773 resulting in a larger 95% confidence interval of (3.5763, 3.8791). For FP/MTC average ratings it is much narrower with standard deviation 0.0169 and 95% confidence interval (3.6852, 3.7512). This suggests that under the model, YA books are rated on average about the same as FP/MTC books but have higher variation in ratings for YA books. 
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 07-07-56" src="https://github.com/user-attachments/assets/cabd6e0f-7d56-47d8-91f3-161791e04c06" />
+
