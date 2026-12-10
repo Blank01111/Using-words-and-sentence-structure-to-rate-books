@@ -103,9 +103,15 @@ Here we have 2 areas of variability. The first is in the uncertainty we have fro
 
 ### Hierarchical modelling
 
+In hierarchical modelling, we assume our data comes from a shared distribution that depends on another factor. An example of this is the probability of patients passing away. This proportion could easily be different by hospital so for each we could have a model that has the same underlying distribution but also different likely values and parameters. We assume a base distribution for each possible parameter which then gets changed (or updated) by our observed data to a new one. We can say that the proportions of the different hospitals have an unknown variance based on what we believe. We can go further by specifying priors for the new parameter values and so on. These are the building blocks of hierarchical modelling. 
 
+#### Setting up our model
 
-### Setting up our model
+In our first model, we assume our data comes from a normal distribution. Even though a normal distribution takes values in all the real numbers and books, ratings are only between 0 and 5, I still feel this is a reasonable approximation assuming it has the right variance. This normal distribution has a precision (the reciprocal of the variance) of $\Psi$ and a different mean for each genre that book belongs to. The distribution of these means I feel has an average of 3.5 as I feel this is the midpoint of books ratings in general. This distribution is assumed to be normal as well with precision $\tau$. Precision is used generally in Bayesian statistics due to the convenience of building the models and priors. 
+
+For $\Psi$ (the mean of our data distribution) I believe that it is on average 5 (variance is on average 0.2) and the spread of this precision is 2. This means that 95% of the time $\Psi$ is between 0.8834 and 3.0161 (or the variance is between 1.3199 and 0.3316) which on looking at the distribution of the average rating and that it can only be between 0 and 5 seems reasonable. If we are wrong, the variance being large enough and the amount of data we have will be updated by our model. The assumed mean and variance of $\Psi$, we get the prior $\Psi \sim Gamma(3.2, 0.8)$. 
+
+On average I feel $\tau$ (the variance of our means for the different genre models) is 4 or on average the variance of the means is 0.25 and the variance is 5. This puts 95% of the variance of the means between 0.1230 and 0.3811. This feels reasonable as I expect the means to vary but not much due to the interconnectivity of the genres (FP and FP/MTC) for example. This gives us a prior of $\tau \sim gamma(0.025, 12.5, 2.5)$. 
 
 Here our model is: 
 
@@ -125,9 +131,5 @@ $$
 \Psi \sim Gamma(12.5, 2.5)
 $$
 
-In our first model, we assume our data comes from a normal distribution. Even though a normal distribution takes values in all the real numbers and books, ratings are only between 0 and 5, I still feel this is a reasonable approximation assuming it has the right variance. This normal distribution has a precision (the reciprocal of the variance) of $\Psi$ and a different mean for each genre that book belongs to. The distribution of these means I feel has an average of 3.5 as I feel this is the midpoint of books ratings in general. This distribution is assumed to be normal as well with precision $\tau$. Precision is used generally in Bayesian statistics due to the convenience of building the models and priors. 
-
-For $\Psi$ (the mean of our data distribution) I believe that it is on average 5 (variance is on average 0.2) and the spread of this precision is 2. This means that 95% of the time $\Psi$ is between 0.8834 and 3.0161 (or the variance is between 1.3199 and 0.3316) which on looking at the distribution of the average rating and that it can only be between 0 and 5 seems reasonable. If we are wrong, the variance being large enough and the amount of data we have will be updated by our model. The assumed mean and variance of $\Psi$, we get the prior $\Psi \sim Gamma(3.2, 0.8)$. 
-
-On average I feel $\tau$ (the variance of our means for the different genre models) is 4 or on average the variance of the means is 0.25 and the variance is 5. This puts 95% of the variance of the means between 0.1230 and 0.3811. This feels reasonable as I expect the means to vary but not much due to the interconnectivity of the genres (FP and FP/MTC) for example. This gives us a prior of $\tau \sim gamma(0.025, 12.5, 2.5)$. 
+#### Simulating the data
 
