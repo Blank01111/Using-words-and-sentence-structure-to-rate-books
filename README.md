@@ -222,3 +222,16 @@ For ease of use, we will sample from these distributions directly, using the $\t
 |Standard deviation of sentence length|0.00009|0.00002|(-0.00013, -0.00004)|
 
 <img width="913" height="561" alt="Screenshot From 2026-12-10 08-49-44" src="https://github.com/user-attachments/assets/592f5a81-7769-469b-9d24-ebfc3e25f4e8" />
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 09-17-49" src="https://github.com/user-attachments/assets/eefdeef6-1002-45d1-b52e-5912b42689a7" />
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 09-18-16" src="https://github.com/user-attachments/assets/54bbade0-19ee-4d78-b345-94da4b8eca0d" />
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 09-18-45" src="https://github.com/user-attachments/assets/c60aefe7-db3b-42bd-a0d9-c631025d5713" />
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 09-19-21" src="https://github.com/user-attachments/assets/12d04f39-db97-4c1a-b627-d647cdd802ad" />
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 09-19-50" src="https://github.com/user-attachments/assets/afebcc15-38d8-43e8-92d2-e5e94a8aa8fd" />
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 09-20-10" src="https://github.com/user-attachments/assets/4663c5d1-2b9e-416c-836e-79229132612e" />
+
