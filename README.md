@@ -210,7 +210,8 @@ where $\alpha$, $\beta_1$, $\beta_2$, $\beta_3$, $\beta_4$, $\beta_5$, $\beta_6$
 
 For ease of use, we will sample from these distributions directly, using the $\tau$ samples in the other distribution. 
 
-|---|---|---|---|
+
 |Coefficient|Mean|Standard deviation|95% confidence interval|
+|---|---|---|---|
 
 <img width="913" height="561" alt="Screenshot From 2026-12-10 08-49-44" src="https://github.com/user-attachments/assets/592f5a81-7769-469b-9d24-ebfc3e25f4e8" />
