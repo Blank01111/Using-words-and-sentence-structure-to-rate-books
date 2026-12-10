@@ -216,9 +216,9 @@ For ease of use, we will sample from these distributions directly, using the $\t
 |Intercept|74.7873|5.4983|(63.9706, 85.5105)|
 |The proportion of unique adjectives|-0.0943|0.0114|(-0.1166, -0.0720)|
 |The proportion of unique verbs|0.1071|0.0133|(0.0810, 0.1333)|
-|The proportion of sentences with structure noun + verb + adjective|0.9156|0.0739|(0.7701,1.0604)|
-|Entropy of basic sentences|-65.5268|5.0662|(-75.4055,-55.5557)|
-|Average sentence length|0.0003|0.00002|(0.0003,0.0004)|
-|Standard deviation of sentence length|0.00009|0.00002|(-0.00013,-0.00004)|
+|The proportion of sentences with structure noun + verb + adjective|0.9156|0.0739|(0.7701, 1.0604)|
+|Entropy of basic sentences|-65.5268|5.0662|(-75.4055, -55.5557)|
+|Average sentence length|0.0003|0.00002|(0.0003, 0.0004)|
+|Standard deviation of sentence length|0.00009|0.00002|(-0.00013, -0.00004)|
 
 <img width="913" height="561" alt="Screenshot From 2026-12-10 08-49-44" src="https://github.com/user-attachments/assets/592f5a81-7769-469b-9d24-ebfc3e25f4e8" />
