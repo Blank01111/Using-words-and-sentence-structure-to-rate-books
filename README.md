@@ -111,7 +111,12 @@ In our first model, we assume our data comes from a normal distribution. Even th
 
 For $\Psi$ (the mean of our data distribution) I believe that it is on average 5 (variance is on average 0.2) and the spread of this precision is 2. This means that 95% of the time $\Psi$ is between 0.8834 and 3.0161 (or the variance is between 1.3199 and 0.3316) which on looking at the distribution of the average rating and that it can only be between 0 and 5 seems reasonable. If we are wrong, the variance being large enough and the amount of data we have will be updated by our model. The assumed mean and variance of $\Psi$, we get the prior $\Psi \sim Gamma(3.2, 0.8)$. 
 
+<img width="857" height="510" alt="Screenshot From 2026-12-10 06-37-11" src="https://github.com/user-attachments/assets/03dece0a-5133-4144-983b-9c0bc07df9c4" />
+
+
 On average I feel $\tau$ (the variance of our means for the different genre models) is 4 or on average the variance of the means is 0.25 and the variance is 5. This puts 95% of the variance of the means between 0.1230 and 0.3811. This feels reasonable as I expect the means to vary but not much due to the interconnectivity of the genres (FP and FP/MTC) for example. This gives us a prior of $\tau \sim gamma(0.025, 12.5, 2.5)$. 
+
+<img width="857" height="510" alt="Screenshot From 2026-12-10 06-37-03" src="https://github.com/user-attachments/assets/587798b8-0644-44cb-8d73-871d5813598e" />
 
 Here our model is: 
 
@@ -138,4 +143,10 @@ Due to not being able to calculate this resulting distribution analytically, we 
 We use runjags in R. We have 2 hyperparameters for this function we planned to experiment with. The first is the burn in period, which is the number of samples we take until we start keeping samples. We also wanted to experiment with the thin value which if set to 5 say only keeps every 5th sample. These are to ensure that the samples converge to our wanted distribution. We used 3 chains, meaning we obtained 3 sets of samples. 
 
 On testing my code though, the distribution converged with burn in period of 0 and thin of 1. This can be seen from the trace plots (the samples plotted as lines for each iteration) that fluctuate randomly above and below a value as we would expect. The autocorrelation plot (which shows how related to the previous sample each is) was fine as well. It drops almost immediately down near 0.  
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 06-39-01" src="https://github.com/user-attachments/assets/9dc03e2a-d0d7-48bf-bdae-771653f7839c" />
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 06-39-21" src="https://github.com/user-attachments/assets/96bf5fb5-4dbc-46b7-8b11-98356a134494" />
+
+#### Analysing our posteriors
 
