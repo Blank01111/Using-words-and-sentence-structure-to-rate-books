@@ -180,7 +180,9 @@ $\Phi$ (the precision for the average ratings of the books under this model) has
 
 #### The model
 
-A linear model is written as $Y_i = \alpha + X_{i,1}\beta_1 + X_{i,2}\beta_2 + \cdots + X_{i,j}\beta_j + \epsilon$ where $\epsilon \sim N(0, \frac{1}{\tau})$. Here again, we use precision instead of variance. In Bayesian linear regression, are final model is not a single line but a family of lines. Again, we use a prior to represent our initial beliefs.  Our prior this time is: 
+The variable Genre will not feature in this part of the analysis
+
+A linear model is written as $Y_i = \alpha + X_{i,1}\beta_1 + X_{i,2}\beta_2 + \cdots + X_{i,j}\beta_j + \epsilon$ where $\epsilon \sim N(0, \frac{1}{\tau})$. Here again, we use precision instead of variance. In Bayesian linear regression, are final model is not a single line but a family of lines. Again, we use a prior to represent our initial beliefs. Our prior this time is: 
 
 $$ 
 \frac{1}{\tau} 
