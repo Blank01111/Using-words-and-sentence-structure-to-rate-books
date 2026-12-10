@@ -205,3 +205,12 @@ $$
 $$
 
 where $\alpha$, $\beta_1$, $\beta_2$, $\beta_3$, $\beta_4$, $\beta_5$, $\beta_6$ are the intercept, and coefficients for the proportion of unique adjectives, the proportion of unique verbs, the proportion of sentences with structure noun + verb + adjective, entropy of basic sentences, average sentence length and the standard deviation of sentence lengths respectively. $\hat{\underline{\beta}}$ is the maximum likelihood estimation of these coefficients (what we would get if we treated the betas as constant with standard regression) and $X^{T}$ is the transpose of the data matrix excluding the genre average ratings. 
+
+#### Analysing the posterior
+
+For ease of use, we will sample from these distributions directly, using the $\tau$ samples in the other distribution. 
+
+|---|---|---|---|
+|Coefficient|Mean|Standard deviation|95% confidence interval|
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 08-49-44" src="https://github.com/user-attachments/assets/592f5a81-7769-469b-9d24-ebfc3e25f4e8" />
