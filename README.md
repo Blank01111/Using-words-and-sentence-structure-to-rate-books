@@ -266,3 +266,9 @@ In this analysis, we have used books from the Gutenberg project and ratings from
 75,000+ gutenberg books and metadata 2025 (no date). Available at: https://www.kaggle.com/datasets/lokeshparab/gutenberg-books-and-metadata-2025 (Accessed: August 23, 2026).
 
 Goodreads datasets (no date). Available at: https://cseweb.ucsd.edu/~jmcauley/datasets/goodreads.html?googsrc=ai-uk (Accessed: August 25, 2026).
+
+Gelman, A. (2014) Bayesian data analysis. Third edition. Boca Raton: CRC Press (Chapman & Hall/CRC texts in statistical science).
+
+Christensen, R. (2011) Bayesian ideas and data analysis : An introduction for scientists and statisticians / monograph. Boca Raton: Taylor & Francis.
+
+Kolln, M. and Funk, R. (2008) Understanding English grammar. Longman.
