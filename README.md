@@ -176,4 +176,13 @@ $\Phi$ (the precision for the average ratings of the books under this model) has
 
 <img width="913" height="561" alt="Screenshot From 2026-12-10 08-13-13" src="https://github.com/user-attachments/assets/5e16e322-7a4f-4b19-a2e6-63da14c9c541" />
 
+### Bayesian linear modelling
+
+#### The model
+
+A linear model is written as $Y_i = \alpha + X_{i,1}\beta_1 + X_{i,2}\beta_2 + \cdots + X_{i,j}\beta_j + \epsilon$ where $\epsilon \sim N(0, \frac{1}{\tau})$. Here again, we use precision instead of variance. In Bayesian linear regression, are final model is not a single line but a family of lines. Again, we use a prior to represent our initial beliefs.  Our prior this time is: 
+
+$$ 
+\frac{1}{\tau} 
+$$ 
 
