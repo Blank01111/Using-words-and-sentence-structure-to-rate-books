@@ -108,3 +108,16 @@ Here our model is:
 $$
 Y_i \mid \mu_j, \Psi, \tau \sim N(\mu_j, \Psi)
 $$
+
+$$
+\mu_j \mid \Psi, \tau \sim N(3.5, \tau)
+$$
+
+$$
+\tau \sim Gamma(3.2, 0.8)
+$$
+
+$$
+\Psi \sim Gamma(12.5, 2.5)
+$$
+
