@@ -255,3 +255,6 @@ The residual plot above shows no pattern, and the points seem to be equally scat
 
 <img width="898" height="493" alt="Screenshot From 2026-12-10 09-37-45" src="https://github.com/user-attachments/assets/1608e3f2-fe35-4c21-82ec-1ab3911dfe38" />
 
+Looking at the normal qq-plot though, we cannot say that the error terms approximately come from a normal distribution. If they were they would all lie very close to the red normal line. This is not the case for the end points which diverge a lot. We would expect some divergence though with 2086 observations; this should be less so. 
+
+## Conclusion
