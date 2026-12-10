@@ -166,3 +166,4 @@ The average ratings of the genres FP/R/YA, FP/YA, and MTC have are distribution 
 
 The remaining genres are FP/MTC/R, FPMTC/R/YA, FP/R, and R have means 3.6815, 3.6249, 3.5804, and 3.6620 respectively. FP/MTC/R, FPMTC/R/YA, FP/R, and R have standard deviations and 95% confidence intervals 0.0431 (3.5961, 3.7645), 0.0139 (3.5986, 3.6532), 0.0411 (3.4990, 3.6602), and 0.0546 (3.5529, 3.7662) respectively. 
 
+Pretty much all of these genres and their distributions do have very similar distributions though indicated by their similar means. This is worth saying as this needs to be considered when reading the interpretation before as it is loosely speaking. It is also worth noting that from our exploratory data analysis, the genres FP, MTC, and R have a lot more data entries than the others making possibly their posterior distributions more reliable than the others. 
