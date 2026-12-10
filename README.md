@@ -133,3 +133,9 @@ $$
 
 #### Simulating the data
 
+Due to not being able to calculate this resulting distribution analytically, we will use Gibbs sampling. This approach takes samples for each distribution in turn. We simulate a value of $\tau$ which in turn is used for the means of the average ratings for each genre, which is combined with the sample of $\psi$ used for the data distribution. 
+
+We use runjags in R. We have 2 hyperparameters for this function we planned to experiment with. The first is the burn in period, which is the number of samples we take until we start keeping samples. We also wanted to experiment with the thin value which if set to 5 say only keeps every 5th sample. These are to ensure that the samples converge to our wanted distribution. We used 3 chains, meaning we obtained 3 sets of samples. 
+
+On testing my code though, the distribution converged with burn in period of 0 and thin of 1. This can be seen from the trace plots (the samples plotted as lines for each iteration) that fluctuate randomly above and below a value as we would expect. The autocorrelation plot (which shows how related to the previous sample each is) was fine as well. It drops almost immediately down near 0.  
+
