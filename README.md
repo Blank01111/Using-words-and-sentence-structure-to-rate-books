@@ -167,3 +167,13 @@ The average ratings of the genres FP/R/YA, FP/YA, and MTC have are distribution 
 The remaining genres are FP/MTC/R, FPMTC/R/YA, FP/R, and R have means 3.6815, 3.6249, 3.5804, and 3.6620 respectively. FP/MTC/R, FPMTC/R/YA, FP/R, and R have standard deviations and 95% confidence intervals 0.0431 (3.5961, 3.7645), 0.0139 (3.5986, 3.6532), 0.0411 (3.4990, 3.6602), and 0.0546 (3.5529, 3.7662) respectively. 
 
 Pretty much all of these genres and their distributions do have very similar distributions though indicated by their similar means. This is worth saying as this needs to be considered when reading the interpretation before as it is loosely speaking. It is also worth noting that from our exploratory data analysis, the genres FP, MTC, and R have a lot more data entries than the others making possibly their posterior distributions more reliable than the others. 
+
+The posterior for $\tau$ (the precision of the means for each genre) has an average value of 8.8605 and 95% confidence interval (8.3148, 8.8561). This illustrates how little the means for the different genres distributions vary. $\tau$ is not variable either with standard deviation 0.2752. This shows how certain our model is for this variable. 
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 08-12-58" src="https://github.com/user-attachments/assets/042722d2-4fec-4120-b7bf-eb9b671682d0" />
+
+$\Phi$ (the precision for the average ratings of the books under this model) has a similar mean of 8.5607. It is a lot more variable with standard deviation 2.6589 which is reflected inside its 95% confidence interval (3.9051, 13.9880). This shows our model is not very certain about this value. 
+
+<img width="913" height="561" alt="Screenshot From 2026-12-10 08-13-13" src="https://github.com/user-attachments/assets/5e16e322-7a4f-4b19-a2e6-63da14c9c541" />
+
+
