@@ -242,3 +242,16 @@ The intercept is the average rating if all other variables are 0. Here that is n
 The beauty of this approach is that we can get a more accurate model by now using the samples to predict the average rating. To do this, we calculated the predicted average rating for each set of samples (our sampled line) and then averaged all the predictions for each set of inputs. Overall, we got a RMSE of 0.3390. That is we were out on average by 0.3390 which is amazing. We still need to check the modelling assumptions though. 
 
 #### Checking the modelling assumptions
+
+Our assumption are as follows:
+* The relationship between average rating and our predictor variables is linear.
+* The error term $\epsilon$ has mean 0.
+* The error term  has constant variance.
+* The error term is approximately normally distributed.
+
+<img width="898" height="493" alt="Screenshot From 2026-12-10 09-35-48" src="https://github.com/user-attachments/assets/4d2dea8c-f701-48b9-99c0-5faaf862f377" />
+
+The residual plot above shows no pattern, and the points seem to be equally scattered above and below 0. There is no real change in the distance between the highest positive points and high negative points. It seems our first 3 assumptions are met. 
+
+<img width="898" height="493" alt="Screenshot From 2026-12-10 09-37-45" src="https://github.com/user-attachments/assets/1608e3f2-fe35-4c21-82ec-1ab3911dfe38" />
+
